@@ -1,57 +1,57 @@
 {
-  "n": 6006,
-  "log_loss_modelo": 0.673696,
-  "brier_modelo": 0.240303,
-  "acierto_modelo": 0.580753,
-  "umbral_alta": 0.7,
+  "n": 6019,
+  "log_loss_modelo": 0.673271,
+  "brier_modelo": 0.24012,
+  "acierto_modelo": 0.579997,
+  "umbral_alta": 0.68,
   "temporada_examen": 20252026,
   "g0": null,
   "encogimiento_justificado": false,
-  "delta_log_loss_encogido": 0.00413,
+  "delta_log_loss_encogido": 0.004137,
   "mercado": {
-    "n": 6004,
-    "log_loss_modelo": 0.67376,
-    "log_loss_mercado": 0.662766,
-    "brier_modelo": 0.240334,
-    "brier_mercado": 0.2353,
-    "n_draftkings": 4162,
-    "log_loss_modelo_dk": 0.674046,
-    "log_loss_mercado_dk": 0.662524,
-    "brier_modelo_dk": 0.240326,
-    "brier_mercado_dk": 0.235189
+    "n": 6017,
+    "log_loss_modelo": 0.673331,
+    "log_loss_mercado": 0.662545,
+    "brier_modelo": 0.240148,
+    "brier_mercado": 0.235192,
+    "n_draftkings": 4175,
+    "log_loss_modelo_dk": 0.673452,
+    "log_loss_mercado_dk": 0.662206,
+    "brier_modelo_dk": 0.24007,
+    "brier_mercado_dk": 0.235034
   },
   "por_nivel_oos": {
     "alta": {
-      "aciertos": 669,
-      "total": 968,
-      "pct": 0.6911
+      "aciertos": 837,
+      "total": 1212,
+      "pct": 0.6906
     },
     "media": {
-      "aciertos": 1953,
-      "total": 3351,
-      "pct": 0.5828
+      "aciertos": 1788,
+      "total": 3111,
+      "pct": 0.5747
     },
     "baja": {
       "aciertos": 866,
-      "total": 1687,
-      "pct": 0.5133
+      "total": 1696,
+      "pct": 0.5106
     }
   },
   "por_nivel_examen": {
     "alta": {
-      "aciertos": 51,
-      "total": 78,
-      "pct": 0.6538
+      "aciertos": 77,
+      "total": 118,
+      "pct": 0.6525
     },
     "media": {
-      "aciertos": 453,
-      "total": 828,
-      "pct": 0.5471
+      "aciertos": 428,
+      "total": 785,
+      "pct": 0.5452
     },
     "baja": {
-      "aciertos": 237,
-      "total": 488,
-      "pct": 0.4857
+      "aciertos": 232,
+      "total": 491,
+      "pct": 0.4725
     }
   },
   "temporada_en_curso": 20262027,
@@ -61,60 +61,60 @@
       "n_entrenamiento": 1401,
       "n_examen": 1400,
       "g0": null,
-      "log_loss_sin_encoger": 0.674681,
-      "log_loss_encogido": 0.674681,
-      "brier_sin_encoger": 0.240066,
-      "brier_encogido": 0.240066,
-      "log_loss": 0.674681,
-      "brier": 0.240066
+      "log_loss_sin_encoger": 0.673609,
+      "log_loss_encogido": 0.673609,
+      "brier_sin_encoger": 0.239635,
+      "brier_encogido": 0.239635,
+      "log_loss": 0.673609,
+      "brier": 0.239635
     },
     {
       "temporada": 20232024,
       "n_entrenamiento": 2801,
       "n_examen": 1400,
       "g0": null,
-      "log_loss_sin_encoger": 0.663247,
-      "log_loss_encogido": 0.663247,
-      "brier_sin_encoger": 0.235407,
-      "brier_encogido": 0.235407,
-      "log_loss": 0.663247,
-      "brier": 0.235407
+      "log_loss_sin_encoger": 0.663198,
+      "log_loss_encogido": 0.663198,
+      "brier_sin_encoger": 0.235381,
+      "brier_encogido": 0.235381,
+      "log_loss": 0.663198,
+      "brier": 0.235381
     },
     {
       "temporada": 20242025,
       "n_entrenamiento": 4201,
       "n_examen": 1398,
       "g0": 40,
-      "log_loss_sin_encoger": 0.667156,
-      "log_loss_encogido": 0.671286,
-      "brier_sin_encoger": 0.237484,
-      "brier_encogido": 0.23943,
-      "log_loss": 0.667156,
-      "brier": 0.237484
+      "log_loss_sin_encoger": 0.667175,
+      "log_loss_encogido": 0.671312,
+      "brier_sin_encoger": 0.237494,
+      "brier_encogido": 0.239443,
+      "log_loss": 0.667175,
+      "brier": 0.237494
     },
     {
       "temporada": 20252026,
       "n_entrenamiento": 5599,
       "n_examen": 1394,
       "g0": null,
-      "log_loss_sin_encoger": 0.690577,
-      "log_loss_encogido": 0.690577,
-      "brier_sin_encoger": 0.248638,
-      "brier_encogido": 0.248638,
-      "log_loss": 0.690577,
-      "brier": 0.248638
+      "log_loss_sin_encoger": 0.690542,
+      "log_loss_encogido": 0.690542,
+      "brier_sin_encoger": 0.24862,
+      "brier_encogido": 0.24862,
+      "log_loss": 0.690542,
+      "brier": 0.24862
     },
     {
       "temporada": 20262027,
       "n_entrenamiento": 6993,
-      "n_examen": 414,
+      "n_examen": 427,
       "g0": 40,
-      "log_loss_sin_encoger": 0.670943,
-      "log_loss_encogido": 0.685763,
-      "brier_sin_encoger": 0.23912,
-      "brier_encogido": 0.246295,
-      "log_loss": 0.670943,
-      "brier": 0.23912
+      "log_loss_sin_encoger": 0.668762,
+      "log_loss_encogido": 0.684076,
+      "brier_sin_encoger": 0.238089,
+      "brier_encogido": 0.24547,
+      "log_loss": 0.668762,
+      "brier": 0.238089
     }
   ]
 }
