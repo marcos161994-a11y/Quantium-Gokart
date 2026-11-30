@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T15:37:25.562572-04:00",
+  "actualizado": "2026-11-29T21:40:29.515104-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-11-29",
   "umbral_alta": 0.68,
@@ -314,7 +314,7 @@
         },
         "portero_visita": {
           "nombre": "Jacob Fowler",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9114,
           "tiros": 463,
           "gsax": 3.91,
