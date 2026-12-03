@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T09:57:54.361269-04:00",
+  "actualizado": "2026-12-03T18:59:41.890047-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-03",
   "umbral_alta": 0.68,
@@ -17,8 +17,8 @@
         "nombre_visita": "Panthers de Florida",
         "ganador": "FLA",
         "nombre_ganador": "Panthers de Florida",
-        "probabilidad": 0.6012,
-        "probabilidad_local": 0.3988,
+        "probabilidad": 0.6171,
+        "probabilidad_local": 0.3829,
         "nivel": "media",
         "linea": "FLA -155",
         "casa": "Draft Kings",
@@ -35,7 +35,7 @@
         },
         "portero_visita": {
           "nombre": "Jacob Markstrom",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.895,
           "tiros": 381,
           "gsax": -3.04,
@@ -56,8 +56,8 @@
         "nombre_visita": "Devils de New Jersey",
         "ganador": "OTT",
         "nombre_ganador": "Senators de Ottawa",
-        "probabilidad": 0.5825,
-        "probabilidad_local": 0.5825,
+        "probabilidad": 0.5855,
+        "probabilidad_local": 0.5855,
         "nivel": "media",
         "linea": "OTT -135",
         "casa": "Draft Kings",
@@ -66,7 +66,7 @@
         "prob_mercado_local": 0.5514,
         "portero_local": {
           "nombre": "Linus Ullmark",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9325,
           "tiros": 385,
           "gsax": 11.34,
@@ -74,7 +74,7 @@
         },
         "portero_visita": {
           "nombre": "Connor Hellebuyck",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9071,
           "tiros": 323,
           "gsax": 1.33,
@@ -95,8 +95,8 @@
         "nombre_visita": "Avalanche de Colorado",
         "ganador": "COL",
         "nombre_ganador": "Avalanche de Colorado",
-        "probabilidad": 0.6194,
-        "probabilidad_local": 0.3806,
+        "probabilidad": 0.5904,
+        "probabilidad_local": 0.4096,
         "nivel": "media",
         "linea": "COL -155",
         "casa": "Draft Kings",
@@ -105,23 +105,27 @@
         "prob_mercado_local": 0.417,
         "portero_local": {
           "nombre": "Daniil Tarasov",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9273,
           "tiros": 289,
           "gsax": 7.03,
           "partidos": 12
         },
         "portero_visita": {
-          "nombre": "Mackenzie Blackwood",
-          "estado": "expected",
-          "sv": 0.9062,
-          "tiros": 512,
-          "gsax": 1.66,
-          "partidos": 20
+          "nombre": "Scott Wedgewood",
+          "estado": "confirmed",
+          "sv": 0.8853,
+          "tiros": 218,
+          "gsax": -3.85,
+          "partidos": 8
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6194,
+        "portero_local_anterior": "Daniil Tarasov",
+        "portero_visita_anterior": "Mackenzie Blackwood"
       },
       {
         "id": "2026020451",
@@ -134,8 +138,8 @@
         "nombre_visita": "Sharks de San José",
         "ganador": "NYR",
         "nombre_ganador": "Rangers de Nueva York",
-        "probabilidad": 0.6126,
-        "probabilidad_local": 0.6126,
+        "probabilidad": 0.608,
+        "probabilidad_local": 0.608,
         "nivel": "media",
         "linea": "NYR -175",
         "casa": "Draft Kings",
@@ -144,23 +148,27 @@
         "prob_mercado_local": 0.6092,
         "portero_local": {
           "nombre": "Dylan Garand",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9064,
           "tiros": 406,
           "gsax": 1.38,
           "partidos": 17
         },
         "portero_visita": {
-          "nombre": "Yaroslav Askarov",
-          "estado": "expected",
-          "sv": 0.8918,
-          "tiros": 564,
-          "gsax": -6.29,
-          "partidos": 19
+          "nombre": "Alex Nedeljkovic",
+          "estado": "confirmed",
+          "sv": 0.883,
+          "tiros": 342,
+          "gsax": -6.83,
+          "partidos": 11
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6126,
+        "portero_local_anterior": "Dylan Garand",
+        "portero_visita_anterior": "Yaroslav Askarov"
       },
       {
         "id": "2026020453",
@@ -173,8 +181,8 @@
         "nombre_visita": "Blue Jackets de Columbus",
         "ganador": "CAR",
         "nombre_ganador": "Hurricanes de Carolina",
-        "probabilidad": 0.766,
-        "probabilidad_local": 0.766,
+        "probabilidad": 0.7873,
+        "probabilidad_local": 0.7873,
         "nivel": "alta",
         "linea": "CAR -310",
         "casa": "Draft Kings",
@@ -183,23 +191,27 @@
         "prob_mercado_local": 0.7258,
         "portero_local": {
           "nombre": "Pyotr Kochetkov",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9113,
           "tiros": 327,
           "gsax": 2.72,
           "partidos": 16
         },
         "portero_visita": {
-          "nombre": "Cam Talbot",
-          "estado": "expected",
-          "sv": 0.9057,
-          "tiros": 403,
-          "gsax": 1.09,
-          "partidos": 15
+          "nombre": "Jet Greaves",
+          "estado": "confirmed",
+          "sv": 0.8776,
+          "tiros": 286,
+          "gsax": -7.26,
+          "partidos": 12
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.766,
+        "portero_local_anterior": "Pyotr Kochetkov",
+        "portero_visita_anterior": "Cam Talbot"
       },
       {
         "id": "2026020452",
@@ -212,8 +224,8 @@
         "nombre_visita": "Islanders de Nueva York",
         "ganador": "PHI",
         "nombre_ganador": "Flyers de Filadelfia",
-        "probabilidad": 0.507,
-        "probabilidad_local": 0.507,
+        "probabilidad": 0.5054,
+        "probabilidad_local": 0.5054,
         "nivel": "baja",
         "linea": "PHI -112",
         "casa": "Draft Kings",
@@ -221,16 +233,16 @@
         "cuota_visita": -108,
         "prob_mercado_local": 0.5043,
         "portero_local": {
-          "nombre": "Dan Vladar",
-          "estado": "expected",
-          "sv": 0.8798,
-          "tiros": 391,
-          "gsax": -9.07,
+          "nombre": "Joseph Woll",
+          "estado": "confirmed",
+          "sv": 0.8889,
+          "tiros": 432,
+          "gsax": -6.1,
           "partidos": 15
         },
         "portero_visita": {
           "nombre": "Ilya Sorokin",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9128,
           "tiros": 539,
           "gsax": 5.28,
@@ -238,7 +250,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.507,
+        "portero_local_anterior": "Dan Vladar",
+        "portero_visita_anterior": "Ilya Sorokin"
       },
       {
         "id": "2026020454",
@@ -251,8 +267,8 @@
         "nombre_visita": "Blackhawks de Chicago",
         "ganador": "NSH",
         "nombre_ganador": "Predators de Nashville",
-        "probabilidad": 0.6653,
-        "probabilidad_local": 0.6653,
+        "probabilidad": 0.6744,
+        "probabilidad_local": 0.6744,
         "nivel": "media",
         "linea": "NSH -218",
         "casa": "Draft Kings",
@@ -261,7 +277,7 @@
         "prob_mercado_local": 0.6575,
         "portero_local": {
           "nombre": "Juuse Saros",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9134,
           "tiros": 589,
           "gsax": 6.13,
@@ -269,7 +285,7 @@
         },
         "portero_visita": {
           "nombre": "Spencer Knight",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8959,
           "tiros": 653,
           "gsax": -4.66,
@@ -300,7 +316,7 @@
         "prob_mercado_local": 0.417,
         "portero_local": {
           "nombre": "Dustin Wolf",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8836,
           "tiros": 438,
           "gsax": -8.51,
@@ -329,8 +345,8 @@
         "nombre_visita": "Capitals de Washington",
         "ganador": "EDM",
         "nombre_ganador": "Oilers de Edmonton",
-        "probabilidad": 0.5971,
-        "probabilidad_local": 0.5971,
+        "probabilidad": 0.6067,
+        "probabilidad_local": 0.6067,
         "nivel": "media",
         "linea": "EDM -118",
         "casa": "Draft Kings",
@@ -339,7 +355,7 @@
         "prob_mercado_local": 0.5174,
         "portero_local": {
           "nombre": "Devon Levi",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8962,
           "tiros": 424,
           "gsax": -2.87,
@@ -347,7 +363,7 @@
         },
         "portero_visita": {
           "nombre": "Logan Thompson",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.885,
           "tiros": 452,
           "gsax": -8.16,
@@ -368,8 +384,8 @@
         "nombre_visita": "Stars de Dallas",
         "ganador": "DAL",
         "nombre_ganador": "Stars de Dallas",
-        "probabilidad": 0.5961,
-        "probabilidad_local": 0.4039,
+        "probabilidad": 0.5829,
+        "probabilidad_local": 0.4171,
         "nivel": "media",
         "linea": "DAL -192",
         "casa": "Draft Kings",
@@ -377,24 +393,28 @@
         "cuota_visita": -192,
         "prob_mercado_local": 0.3691,
         "portero_local": {
-          "nombre": "Joey Daccord",
+          "nombre": "Nikke Kokko",
           "estado": "expected",
-          "sv": 0.8846,
-          "tiros": 364,
-          "gsax": -6.69,
-          "partidos": 15
+          "sv": null,
+          "tiros": null,
+          "gsax": null,
+          "partidos": null
         },
         "portero_visita": {
-          "nombre": "Jake Oettinger",
-          "estado": "expected",
-          "sv": 0.9093,
-          "tiros": 496,
-          "gsax": 3.11,
-          "partidos": 21
+          "nombre": "Casey DeSmith",
+          "estado": "confirmed",
+          "sv": 0.8924,
+          "tiros": 158,
+          "gsax": -1.67,
+          "partidos": 7
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5961,
+        "portero_local_anterior": "Joey Daccord",
+        "portero_visita_anterior": "Jake Oettinger"
       },
       {
         "id": "2026020458",
@@ -407,8 +427,8 @@
         "nombre_visita": "Mammoth de Utah",
         "ganador": "VGK",
         "nombre_ganador": "Golden Knights de Vegas",
-        "probabilidad": 0.682,
-        "probabilidad_local": 0.682,
+        "probabilidad": 0.6892,
+        "probabilidad_local": 0.6892,
         "nivel": "alta",
         "linea": "VGK -185",
         "casa": "Draft Kings",
@@ -416,12 +436,12 @@
         "cuota_visita": 154,
         "prob_mercado_local": 0.6225,
         "portero_local": {
-          "nombre": "Carter Hart",
-          "estado": "expected",
-          "sv": 0.8873,
-          "tiros": 408,
-          "gsax": -6.42,
-          "partidos": 16
+          "nombre": "Adin Hill",
+          "estado": "confirmed",
+          "sv": 0.8997,
+          "tiros": 339,
+          "gsax": -1.12,
+          "partidos": 14
         },
         "portero_visita": {
           "nombre": "Sebastian Cossa",
@@ -433,7 +453,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.682,
+        "portero_local_anterior": "Carter Hart",
+        "portero_visita_anterior": "Sebastian Cossa"
       },
       {
         "id": "2026020459",
@@ -446,8 +470,8 @@
         "nombre_visita": "Wild de Minnesota",
         "ganador": "MIN",
         "nombre_ganador": "Wild de Minnesota",
-        "probabilidad": 0.6331,
-        "probabilidad_local": 0.3669,
+        "probabilidad": 0.6344,
+        "probabilidad_local": 0.3656,
         "nivel": "media",
         "linea": "MIN -142",
         "casa": "Draft Kings",
@@ -456,7 +480,7 @@
         "prob_mercado_local": 0.4365,
         "portero_local": {
           "nombre": "Darcy Kuemper",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8907,
           "tiros": 430,
           "gsax": -5.29,
@@ -464,7 +488,7 @@
         },
         "portero_visita": {
           "nombre": "Jesper Wallstedt",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9162,
           "tiros": 656,
           "gsax": 8.63,
@@ -487,8 +511,8 @@
         "nombre_visita": "Sharks de San José",
         "ganador": "NYI",
         "nombre_ganador": "Islanders de Nueva York",
-        "probabilidad": 0.5944,
-        "probabilidad_local": 0.5944,
+        "probabilidad": 0.5909,
+        "probabilidad_local": 0.5909,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -497,23 +521,27 @@
         "prob_mercado_local": null,
         "portero_local": {
           "nombre": "Semyon Varlamov",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8933,
           "tiros": 225,
           "gsax": -2.18,
           "partidos": 9
         },
         "portero_visita": {
-          "nombre": "Alex Nedeljkovic",
+          "nombre": "Yaroslav Askarov",
           "estado": "expected",
-          "sv": 0.883,
-          "tiros": 342,
-          "gsax": -6.83,
-          "partidos": 11
+          "sv": 0.8918,
+          "tiros": 564,
+          "gsax": -6.29,
+          "partidos": 19
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5944,
+        "portero_local_anterior": "Semyon Varlamov",
+        "portero_visita_anterior": "Alex Nedeljkovic"
       },
       {
         "id": "2026020461",
@@ -604,8 +632,8 @@
         "nombre_visita": "Kraken de Seattle",
         "ganador": "ANA",
         "nombre_ganador": "Ducks de Anaheim",
-        "probabilidad": 0.5382,
-        "probabilidad_local": 0.5382,
+        "probabilidad": 0.5462,
+        "probabilidad_local": 0.5462,
         "nivel": "baja",
         "linea": "",
         "casa": "",
@@ -621,16 +649,20 @@
           "partidos": 8
         },
         "portero_visita": {
-          "nombre": "Nikke Kokko",
+          "nombre": "Joey Daccord",
           "estado": "expected",
-          "sv": null,
-          "tiros": null,
-          "gsax": null,
-          "partidos": null
+          "sv": 0.8846,
+          "tiros": 364,
+          "gsax": -6.69,
+          "partidos": 15
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5382,
+        "portero_local_anterior": "Laurent Brossoit",
+        "portero_visita_anterior": "Nikke Kokko"
       }
     ]
   },
@@ -646,8 +678,8 @@
       "nombre_visita": "Panthers de Florida",
       "ganador": "FLA",
       "nombre_ganador": "Panthers de Florida",
-      "probabilidad": 0.6012,
-      "probabilidad_local": 0.3988,
+      "probabilidad": 0.6171,
+      "probabilidad_local": 0.3829,
       "nivel": "media",
       "linea": "FLA -155",
       "casa": "Draft Kings",
@@ -664,7 +696,7 @@
       },
       "portero_visita": {
         "nombre": "Jacob Markstrom",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.895,
         "tiros": 381,
         "gsax": -3.04,
@@ -685,8 +717,8 @@
       "nombre_visita": "Devils de New Jersey",
       "ganador": "OTT",
       "nombre_ganador": "Senators de Ottawa",
-      "probabilidad": 0.5825,
-      "probabilidad_local": 0.5825,
+      "probabilidad": 0.5855,
+      "probabilidad_local": 0.5855,
       "nivel": "media",
       "linea": "OTT -135",
       "casa": "Draft Kings",
@@ -695,7 +727,7 @@
       "prob_mercado_local": 0.5514,
       "portero_local": {
         "nombre": "Linus Ullmark",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9325,
         "tiros": 385,
         "gsax": 11.34,
@@ -703,7 +735,7 @@
       },
       "portero_visita": {
         "nombre": "Connor Hellebuyck",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9071,
         "tiros": 323,
         "gsax": 1.33,
@@ -724,8 +756,8 @@
       "nombre_visita": "Avalanche de Colorado",
       "ganador": "COL",
       "nombre_ganador": "Avalanche de Colorado",
-      "probabilidad": 0.6194,
-      "probabilidad_local": 0.3806,
+      "probabilidad": 0.5904,
+      "probabilidad_local": 0.4096,
       "nivel": "media",
       "linea": "COL -155",
       "casa": "Draft Kings",
@@ -734,23 +766,27 @@
       "prob_mercado_local": 0.417,
       "portero_local": {
         "nombre": "Daniil Tarasov",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9273,
         "tiros": 289,
         "gsax": 7.03,
         "partidos": 12
       },
       "portero_visita": {
-        "nombre": "Mackenzie Blackwood",
-        "estado": "expected",
-        "sv": 0.9062,
-        "tiros": 512,
-        "gsax": 1.66,
-        "partidos": 20
+        "nombre": "Scott Wedgewood",
+        "estado": "confirmed",
+        "sv": 0.8853,
+        "tiros": 218,
+        "gsax": -3.85,
+        "partidos": 8
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.6194,
+      "portero_local_anterior": "Daniil Tarasov",
+      "portero_visita_anterior": "Mackenzie Blackwood"
     },
     {
       "id": "2026020451",
@@ -763,8 +799,8 @@
       "nombre_visita": "Sharks de San José",
       "ganador": "NYR",
       "nombre_ganador": "Rangers de Nueva York",
-      "probabilidad": 0.6126,
-      "probabilidad_local": 0.6126,
+      "probabilidad": 0.608,
+      "probabilidad_local": 0.608,
       "nivel": "media",
       "linea": "NYR -175",
       "casa": "Draft Kings",
@@ -773,23 +809,27 @@
       "prob_mercado_local": 0.6092,
       "portero_local": {
         "nombre": "Dylan Garand",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9064,
         "tiros": 406,
         "gsax": 1.38,
         "partidos": 17
       },
       "portero_visita": {
-        "nombre": "Yaroslav Askarov",
-        "estado": "expected",
-        "sv": 0.8918,
-        "tiros": 564,
-        "gsax": -6.29,
-        "partidos": 19
+        "nombre": "Alex Nedeljkovic",
+        "estado": "confirmed",
+        "sv": 0.883,
+        "tiros": 342,
+        "gsax": -6.83,
+        "partidos": 11
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.6126,
+      "portero_local_anterior": "Dylan Garand",
+      "portero_visita_anterior": "Yaroslav Askarov"
     },
     {
       "id": "2026020453",
@@ -802,8 +842,8 @@
       "nombre_visita": "Blue Jackets de Columbus",
       "ganador": "CAR",
       "nombre_ganador": "Hurricanes de Carolina",
-      "probabilidad": 0.766,
-      "probabilidad_local": 0.766,
+      "probabilidad": 0.7873,
+      "probabilidad_local": 0.7873,
       "nivel": "alta",
       "linea": "CAR -310",
       "casa": "Draft Kings",
@@ -812,23 +852,27 @@
       "prob_mercado_local": 0.7258,
       "portero_local": {
         "nombre": "Pyotr Kochetkov",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9113,
         "tiros": 327,
         "gsax": 2.72,
         "partidos": 16
       },
       "portero_visita": {
-        "nombre": "Cam Talbot",
-        "estado": "expected",
-        "sv": 0.9057,
-        "tiros": 403,
-        "gsax": 1.09,
-        "partidos": 15
+        "nombre": "Jet Greaves",
+        "estado": "confirmed",
+        "sv": 0.8776,
+        "tiros": 286,
+        "gsax": -7.26,
+        "partidos": 12
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.766,
+      "portero_local_anterior": "Pyotr Kochetkov",
+      "portero_visita_anterior": "Cam Talbot"
     },
     {
       "id": "2026020452",
@@ -841,8 +885,8 @@
       "nombre_visita": "Islanders de Nueva York",
       "ganador": "PHI",
       "nombre_ganador": "Flyers de Filadelfia",
-      "probabilidad": 0.507,
-      "probabilidad_local": 0.507,
+      "probabilidad": 0.5054,
+      "probabilidad_local": 0.5054,
       "nivel": "baja",
       "linea": "PHI -112",
       "casa": "Draft Kings",
@@ -850,16 +894,16 @@
       "cuota_visita": -108,
       "prob_mercado_local": 0.5043,
       "portero_local": {
-        "nombre": "Dan Vladar",
-        "estado": "expected",
-        "sv": 0.8798,
-        "tiros": 391,
-        "gsax": -9.07,
+        "nombre": "Joseph Woll",
+        "estado": "confirmed",
+        "sv": 0.8889,
+        "tiros": 432,
+        "gsax": -6.1,
         "partidos": 15
       },
       "portero_visita": {
         "nombre": "Ilya Sorokin",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9128,
         "tiros": 539,
         "gsax": 5.28,
@@ -867,7 +911,11 @@
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.507,
+      "portero_local_anterior": "Dan Vladar",
+      "portero_visita_anterior": "Ilya Sorokin"
     },
     {
       "id": "2026020454",
@@ -880,8 +928,8 @@
       "nombre_visita": "Blackhawks de Chicago",
       "ganador": "NSH",
       "nombre_ganador": "Predators de Nashville",
-      "probabilidad": 0.6653,
-      "probabilidad_local": 0.6653,
+      "probabilidad": 0.6744,
+      "probabilidad_local": 0.6744,
       "nivel": "media",
       "linea": "NSH -218",
       "casa": "Draft Kings",
@@ -890,7 +938,7 @@
       "prob_mercado_local": 0.6575,
       "portero_local": {
         "nombre": "Juuse Saros",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9134,
         "tiros": 589,
         "gsax": 6.13,
@@ -898,7 +946,7 @@
       },
       "portero_visita": {
         "nombre": "Spencer Knight",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8959,
         "tiros": 653,
         "gsax": -4.66,
@@ -929,7 +977,7 @@
       "prob_mercado_local": 0.417,
       "portero_local": {
         "nombre": "Dustin Wolf",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8836,
         "tiros": 438,
         "gsax": -8.51,
@@ -958,8 +1006,8 @@
       "nombre_visita": "Capitals de Washington",
       "ganador": "EDM",
       "nombre_ganador": "Oilers de Edmonton",
-      "probabilidad": 0.5971,
-      "probabilidad_local": 0.5971,
+      "probabilidad": 0.6067,
+      "probabilidad_local": 0.6067,
       "nivel": "media",
       "linea": "EDM -118",
       "casa": "Draft Kings",
@@ -968,7 +1016,7 @@
       "prob_mercado_local": 0.5174,
       "portero_local": {
         "nombre": "Devon Levi",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8962,
         "tiros": 424,
         "gsax": -2.87,
@@ -976,7 +1024,7 @@
       },
       "portero_visita": {
         "nombre": "Logan Thompson",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.885,
         "tiros": 452,
         "gsax": -8.16,
@@ -997,8 +1045,8 @@
       "nombre_visita": "Stars de Dallas",
       "ganador": "DAL",
       "nombre_ganador": "Stars de Dallas",
-      "probabilidad": 0.5961,
-      "probabilidad_local": 0.4039,
+      "probabilidad": 0.5829,
+      "probabilidad_local": 0.4171,
       "nivel": "media",
       "linea": "DAL -192",
       "casa": "Draft Kings",
@@ -1006,24 +1054,28 @@
       "cuota_visita": -192,
       "prob_mercado_local": 0.3691,
       "portero_local": {
-        "nombre": "Joey Daccord",
+        "nombre": "Nikke Kokko",
         "estado": "expected",
-        "sv": 0.8846,
-        "tiros": 364,
-        "gsax": -6.69,
-        "partidos": 15
+        "sv": null,
+        "tiros": null,
+        "gsax": null,
+        "partidos": null
       },
       "portero_visita": {
-        "nombre": "Jake Oettinger",
-        "estado": "expected",
-        "sv": 0.9093,
-        "tiros": 496,
-        "gsax": 3.11,
-        "partidos": 21
+        "nombre": "Casey DeSmith",
+        "estado": "confirmed",
+        "sv": 0.8924,
+        "tiros": 158,
+        "gsax": -1.67,
+        "partidos": 7
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.5961,
+      "portero_local_anterior": "Joey Daccord",
+      "portero_visita_anterior": "Jake Oettinger"
     },
     {
       "id": "2026020458",
@@ -1036,8 +1088,8 @@
       "nombre_visita": "Mammoth de Utah",
       "ganador": "VGK",
       "nombre_ganador": "Golden Knights de Vegas",
-      "probabilidad": 0.682,
-      "probabilidad_local": 0.682,
+      "probabilidad": 0.6892,
+      "probabilidad_local": 0.6892,
       "nivel": "alta",
       "linea": "VGK -185",
       "casa": "Draft Kings",
@@ -1045,12 +1097,12 @@
       "cuota_visita": 154,
       "prob_mercado_local": 0.6225,
       "portero_local": {
-        "nombre": "Carter Hart",
-        "estado": "expected",
-        "sv": 0.8873,
-        "tiros": 408,
-        "gsax": -6.42,
-        "partidos": 16
+        "nombre": "Adin Hill",
+        "estado": "confirmed",
+        "sv": 0.8997,
+        "tiros": 339,
+        "gsax": -1.12,
+        "partidos": 14
       },
       "portero_visita": {
         "nombre": "Sebastian Cossa",
@@ -1062,7 +1114,11 @@
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.682,
+      "portero_local_anterior": "Carter Hart",
+      "portero_visita_anterior": "Sebastian Cossa"
     },
     {
       "id": "2026020459",
@@ -1075,8 +1131,8 @@
       "nombre_visita": "Wild de Minnesota",
       "ganador": "MIN",
       "nombre_ganador": "Wild de Minnesota",
-      "probabilidad": 0.6331,
-      "probabilidad_local": 0.3669,
+      "probabilidad": 0.6344,
+      "probabilidad_local": 0.3656,
       "nivel": "media",
       "linea": "MIN -142",
       "casa": "Draft Kings",
@@ -1085,7 +1141,7 @@
       "prob_mercado_local": 0.4365,
       "portero_local": {
         "nombre": "Darcy Kuemper",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8907,
         "tiros": 430,
         "gsax": -5.29,
@@ -1093,7 +1149,7 @@
       },
       "portero_visita": {
         "nombre": "Jesper Wallstedt",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9162,
         "tiros": 656,
         "gsax": 8.63,
