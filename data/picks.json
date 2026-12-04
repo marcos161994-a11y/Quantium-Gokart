@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T18:59:41.890047-04:00",
+  "actualizado": "2026-12-04T04:27:15.210953-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-03",
   "umbral_alta": 0.68,
@@ -511,8 +511,8 @@
         "nombre_visita": "Sharks de San José",
         "ganador": "NYI",
         "nombre_ganador": "Islanders de Nueva York",
-        "probabilidad": 0.5909,
-        "probabilidad_local": 0.5909,
+        "probabilidad": 0.5937,
+        "probabilidad_local": 0.5937,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -530,10 +530,10 @@
         "portero_visita": {
           "nombre": "Yaroslav Askarov",
           "estado": "expected",
-          "sv": 0.8918,
-          "tiros": 564,
-          "gsax": -6.29,
-          "partidos": 19
+          "sv": 0.8881,
+          "tiros": 572,
+          "gsax": -8.52,
+          "partidos": 20
         },
         "estado": "programado",
         "periodo": "",
@@ -554,8 +554,8 @@
         "nombre_visita": "Blackhawks de Chicago",
         "ganador": "STL",
         "nombre_ganador": "Blues de San Luis",
-        "probabilidad": 0.6327,
-        "probabilidad_local": 0.6327,
+        "probabilidad": 0.631,
+        "probabilidad_local": 0.631,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -573,10 +573,10 @@
         "portero_visita": {
           "nombre": "Drew Commesso",
           "estado": "expected",
-          "sv": 0.902,
-          "tiros": 51,
-          "gsax": -0.05,
-          "partidos": 2
+          "sv": 0.9118,
+          "tiros": 68,
+          "gsax": 0.6,
+          "partidos": 3
         },
         "estado": "programado",
         "periodo": "",
@@ -632,8 +632,8 @@
         "nombre_visita": "Kraken de Seattle",
         "ganador": "ANA",
         "nombre_ganador": "Ducks de Anaheim",
-        "probabilidad": 0.5462,
-        "probabilidad_local": 0.5462,
+        "probabilidad": 0.5308,
+        "probabilidad_local": 0.5308,
         "nivel": "baja",
         "linea": "",
         "casa": "",
@@ -641,20 +641,20 @@
         "cuota_visita": null,
         "prob_mercado_local": null,
         "portero_local": {
-          "nombre": "Laurent Brossoit",
+          "nombre": "Lukas Dostal",
           "estado": "expected",
-          "sv": 0.87,
-          "tiros": 200,
-          "gsax": -6.6,
-          "partidos": 8
+          "sv": 0.856,
+          "tiros": 361,
+          "gsax": -16.98,
+          "partidos": 15
         },
         "portero_visita": {
           "nombre": "Joey Daccord",
           "estado": "expected",
-          "sv": 0.8846,
-          "tiros": 364,
-          "gsax": -6.69,
-          "partidos": 15
+          "sv": 0.8862,
+          "tiros": 369,
+          "gsax": -6.21,
+          "partidos": 16
         },
         "estado": "programado",
         "periodo": "",
