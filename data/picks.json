@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T15:37:15.689402-04:00",
+  "actualizado": "2026-12-05T21:18:50.491703-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-05",
   "umbral_alta": 0.68,
@@ -427,8 +427,8 @@
         "nombre_visita": "Mammoth de Utah",
         "ganador": "LAK",
         "nombre_ganador": "Kings de Los Ángeles",
-        "probabilidad": 0.5169,
-        "probabilidad_local": 0.5169,
+        "probabilidad": 0.5274,
+        "probabilidad_local": 0.5274,
         "nivel": "baja",
         "linea": "LAK -115",
         "casa": "Draft Kings",
@@ -437,7 +437,7 @@
         "prob_mercado_local": 0.5108,
         "portero_local": {
           "nombre": "Anton Forsberg",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8992,
           "tiros": 258,
           "gsax": -0.97,
@@ -445,7 +445,7 @@
         },
         "portero_visita": {
           "nombre": "Karel Vejmelka",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8745,
           "tiros": 478,
           "gsax": -13.63,
@@ -484,7 +484,7 @@
         },
         "portero_visita": {
           "nombre": "Jake Oettinger",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9102,
           "tiros": 501,
           "gsax": 3.6,
@@ -663,8 +663,8 @@
         "nombre_visita": "Jets de Winnipeg",
         "ganador": "WPG",
         "nombre_ganador": "Jets de Winnipeg",
-        "probabilidad": 0.5491,
-        "probabilidad_local": 0.4509,
+        "probabilidad": 0.5403,
+        "probabilidad_local": 0.4597,
         "nivel": "baja",
         "linea": "ANA -142",
         "casa": "Draft Kings",
@@ -680,16 +680,20 @@
           "partidos": 16
         },
         "portero_visita": {
-          "nombre": "Nico Daws",
-          "estado": "expected",
-          "sv": 0.898,
-          "tiros": 245,
-          "gsax": -1.24,
-          "partidos": 11
+          "nombre": "Stuart Skinner",
+          "estado": "confirmed",
+          "sv": 0.8879,
+          "tiros": 562,
+          "gsax": -8.49,
+          "partidos": 21
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5491,
+        "portero_local_anterior": "Lukas Dostal",
+        "portero_visita_anterior": "Nico Daws"
       },
       {
         "id": "2026020481",
@@ -1154,8 +1158,8 @@
       "nombre_visita": "Mammoth de Utah",
       "ganador": "LAK",
       "nombre_ganador": "Kings de Los Ángeles",
-      "probabilidad": 0.5169,
-      "probabilidad_local": 0.5169,
+      "probabilidad": 0.5274,
+      "probabilidad_local": 0.5274,
       "nivel": "baja",
       "linea": "LAK -115",
       "casa": "Draft Kings",
@@ -1164,7 +1168,7 @@
       "prob_mercado_local": 0.5108,
       "portero_local": {
         "nombre": "Anton Forsberg",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8992,
         "tiros": 258,
         "gsax": -0.97,
@@ -1172,7 +1176,7 @@
       },
       "portero_visita": {
         "nombre": "Karel Vejmelka",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8745,
         "tiros": 478,
         "gsax": -13.63,
@@ -1211,7 +1215,7 @@
       },
       "portero_visita": {
         "nombre": "Jake Oettinger",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9102,
         "tiros": 501,
         "gsax": 3.6,
