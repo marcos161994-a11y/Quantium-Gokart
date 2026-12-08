@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T20:52:30.821146-04:00",
+  "actualizado": "2026-12-08T05:10:51.892381-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-07",
   "umbral_alta": 0.68,
@@ -301,8 +301,8 @@
         "nombre_visita": "Rangers de Nueva York",
         "ganador": "CAR",
         "nombre_ganador": "Hurricanes de Carolina",
-        "probabilidad": 0.7316,
-        "probabilidad_local": 0.7316,
+        "probabilidad": 0.7329,
+        "probabilidad_local": 0.7329,
         "nivel": "alta",
         "linea": "CAR -310",
         "casa": "Draft Kings",
@@ -320,10 +320,10 @@
         "portero_visita": {
           "nombre": "Dylan Garand",
           "estado": "expected",
-          "sv": 0.9049,
-          "tiros": 431,
-          "gsax": 0.81,
-          "partidos": 18
+          "sv": 0.9025,
+          "tiros": 441,
+          "gsax": -0.22,
+          "partidos": 19
         },
         "estado": "programado",
         "periodo": "",
