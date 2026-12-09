@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T18:41:05.610063-04:00",
+  "actualizado": "2026-12-09T03:15:44.615902-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-08",
   "umbral_alta": 0.68,
@@ -503,8 +503,8 @@
         "nombre_visita": "Sharks de San José",
         "ganador": "LAK",
         "nombre_ganador": "Kings de Los Ángeles",
-        "probabilidad": 0.6135,
-        "probabilidad_local": 0.6135,
+        "probabilidad": 0.6123,
+        "probabilidad_local": 0.6123,
         "nivel": "media",
         "linea": "LAK -205",
         "casa": "DraftKings",
@@ -522,10 +522,10 @@
         "portero_visita": {
           "nombre": "Alex Nedeljkovic",
           "estado": "expected",
-          "sv": 0.8709,
-          "tiros": 364,
-          "gsax": -11.69,
-          "partidos": 12
+          "sv": 0.8734,
+          "tiros": 379,
+          "gsax": -11.24,
+          "partidos": 13
         },
         "estado": "programado",
         "periodo": "",
