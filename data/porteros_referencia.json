@@ -1741,7 +1741,7 @@
       "id": 8481611,
       "nombre": "Pyotr Kochetkov",
       "sv": 0.91327,
-      "gsax": 8.218394648829417,
+      "gsax": 8.205518795899081,
       "inicios": 18,
       "tiros": 369,
       "saves": 337
@@ -1749,17 +1749,17 @@
     "MIN": {
       "id": 8482661,
       "nombre": "Jesper Wallstedt",
-      "sv": 0.91139,
-      "gsax": 14.493979933110381,
+      "sv": 0.90997,
+      "gsax": 13.667708863520716,
       "inicios": 27,
-      "tiros": 711,
-      "saves": 648
+      "tiros": 722,
+      "saves": 657
     },
     "NYR": {
       "id": 8482193,
       "nombre": "Dylan Garand",
       "sv": 0.90062,
-      "gsax": 4.643589743589757,
+      "gsax": 4.626735984876007,
       "inicios": 17,
       "tiros": 483,
       "saves": 435
@@ -1767,44 +1767,44 @@
     "DET": {
       "id": 8476434,
       "nombre": "John Gibson",
-      "sv": 0.86243,
-      "gsax": -10.800668896321099,
+      "sv": 0.86118,
+      "gsax": -11.61532029375411,
       "inicios": 17,
-      "tiros": 378,
-      "saves": 326
+      "tiros": 389,
+      "saves": 335
     },
     "TBL": {
       "id": 8476883,
       "nombre": "Andrei Vasilevskiy",
-      "sv": 0.89866,
-      "gsax": 4.003307320698639,
-      "inicios": 22,
-      "tiros": 523,
-      "saves": 470
+      "sv": 0.89692,
+      "gsax": 3.253799171089952,
+      "inicios": 23,
+      "tiros": 553,
+      "saves": 496
     },
     "OTT": {
       "id": 8476999,
       "nombre": "Linus Ullmark",
-      "sv": 0.93216,
-      "gsax": 18.809773318468956,
-      "inicios": 19,
-      "tiros": 457,
-      "saves": 426
+      "sv": 0.93037,
+      "gsax": 18.646113575219943,
+      "inicios": 20,
+      "tiros": 474,
+      "saves": 441
     },
     "TOR": {
       "id": 8475683,
       "nombre": "Sergei Bobrovsky",
-      "sv": 0.88059,
-      "gsax": -4.88231140839838,
-      "inicios": 16,
-      "tiros": 469,
-      "saves": 413
+      "sv": 0.87959,
+      "gsax": -5.610557696502553,
+      "inicios": 17,
+      "tiros": 490,
+      "saves": 431
     },
     "CHI": {
       "id": 8481519,
       "nombre": "Spencer Knight",
       "sv": 0.88873,
-      "gsax": -1.6150130063173265,
+      "gsax": -1.6397876826873699,
       "inicios": 25,
       "tiros": 710,
       "saves": 631
@@ -1812,17 +1812,17 @@
     "CGY": {
       "id": 8481692,
       "nombre": "Dustin Wolf",
-      "sv": 0.87265,
-      "gsax": -8.79238201412113,
-      "inicios": 16,
-      "tiros": 479,
-      "saves": 418
+      "sv": 0.87884,
+      "gsax": -6.34181633098234,
+      "inicios": 17,
+      "tiros": 520,
+      "saves": 457
     },
     "STL": {
       "id": 8480981,
       "nombre": "Joel Hofer",
       "sv": 0.92248,
-      "gsax": 20.300445930880755,
+      "gsax": 20.27793935868533,
       "inicios": 22,
       "tiros": 645,
       "saves": 595
@@ -1831,7 +1831,7 @@
       "id": 8482221,
       "nombre": "Devon Levi",
       "sv": 0.90239,
-      "gsax": 5.71445559271649,
+      "gsax": 5.696938849705532,
       "inicios": 19,
       "tiros": 502,
       "saves": 453
@@ -1840,7 +1840,7 @@
       "id": 8480045,
       "nombre": "Ukko-Pekka Luukkonen",
       "sv": 0.88387,
-      "gsax": -3.3182831661092678,
+      "gsax": -3.3345088344361216,
       "inicios": 17,
       "tiros": 465,
       "saves": 411
@@ -1848,17 +1848,17 @@
     "NYI": {
       "id": 8478009,
       "nombre": "Ilya Sorokin",
-      "sv": 0.91816,
-      "gsax": 16.59468599033812,
-      "inicios": 21,
-      "tiros": 611,
-      "saves": 561
+      "sv": 0.91653,
+      "gsax": 16.188358903511926,
+      "inicios": 22,
+      "tiros": 635,
+      "saves": 582
     },
     "ANA": {
       "id": 8480843,
       "nombre": "Lukas Dostal",
       "sv": 0.84725,
-      "gsax": -18.331958379784453,
+      "gsax": -18.34657892823384,
       "inicios": 17,
       "tiros": 419,
       "saves": 355
@@ -1867,7 +1867,7 @@
       "id": 8478916,
       "nombre": "Joey Daccord",
       "sv": 0.87657,
-      "gsax": -5.729803047194366,
+      "gsax": -5.743655929615329,
       "inicios": 14,
       "tiros": 397,
       "saves": 348
@@ -1875,17 +1875,17 @@
     "LAK": {
       "id": 8475311,
       "nombre": "Darcy Kuemper",
-      "sv": 0.88864,
-      "gsax": -1.0812337421033362,
-      "inicios": 17,
-      "tiros": 458,
-      "saves": 407
+      "sv": 0.88934,
+      "gsax": -0.8284737875372912,
+      "inicios": 18,
+      "tiros": 488,
+      "saves": 434
     },
     "COL": {
       "id": 8478406,
       "nombre": "Mackenzie Blackwood",
       "sv": 0.90625,
-      "gsax": 7.804384986993682,
+      "gsax": 7.7865193048789365,
       "inicios": 19,
       "tiros": 512,
       "saves": 464
@@ -1893,17 +1893,17 @@
     "FLA": {
       "id": 8474593,
       "nombre": "Jacob Markstrom",
-      "sv": 0.89885,
-      "gsax": 3.4119286510590996,
-      "inicios": 18,
-      "tiros": 435,
-      "saves": 391
+      "sv": 0.90434,
+      "gsax": 6.120700937977176,
+      "inicios": 19,
+      "tiros": 460,
+      "saves": 416
     },
     "WSH": {
       "id": 8480313,
       "nombre": "Logan Thompson",
       "sv": 0.88593,
-      "gsax": -2.669713861018181,
+      "gsax": -2.688068057878297,
       "inicios": 21,
       "tiros": 526,
       "saves": 466
@@ -1911,44 +1911,44 @@
     "PIT": {
       "id": 8481668,
       "nombre": "Arturs Silovs",
-      "sv": 0.87366,
-      "gsax": -8.100297287253795,
-      "inicios": 18,
-      "tiros": 467,
-      "saves": 408
+      "sv": 0.87854,
+      "gsax": -6.174725514433192,
+      "inicios": 19,
+      "tiros": 494,
+      "saves": 434
     },
     "NJD": {
       "id": 8476945,
       "nombre": "Connor Hellebuyck",
-      "sv": 0.91129,
-      "gsax": 7.545373467112597,
-      "inicios": 15,
-      "tiros": 372,
-      "saves": 339
+      "sv": 0.91435,
+      "gsax": 9.25634407038467,
+      "inicios": 16,
+      "tiros": 397,
+      "saves": 363
     },
     "SJS": {
       "id": 8482137,
       "nombre": "Yaroslav Askarov",
-      "sv": 0.88732,
-      "gsax": -2.353511705685605,
-      "inicios": 22,
-      "tiros": 639,
-      "saves": 567
+      "sv": 0.88323,
+      "gsax": -5.2160255944157825,
+      "inicios": 23,
+      "tiros": 668,
+      "saves": 590
     },
     "MTL": {
       "id": 8484170,
       "nombre": "Jacob Fowler",
-      "sv": 0.9099,
-      "gsax": 10.491081382385744,
-      "inicios": 20,
-      "tiros": 555,
-      "saves": 505
+      "sv": 0.90673,
+      "gsax": 9.08670835454086,
+      "inicios": 21,
+      "tiros": 579,
+      "saves": 525
     },
     "CBJ": {
       "id": 8475660,
       "nombre": "Cam Talbot",
       "sv": 0.90823,
-      "gsax": 7.321999256781851,
+      "gsax": 7.3071693448702035,
       "inicios": 15,
       "tiros": 425,
       "saves": 386
@@ -1957,7 +1957,7 @@
       "id": 8482447,
       "nombre": "Leevi Merilainen",
       "sv": 0.87901,
-      "gsax": -7.827610553697468,
+      "gsax": -7.850396277175832,
       "inicios": 21,
       "tiros": 653,
       "saves": 574
@@ -1966,7 +1966,7 @@
       "id": 8479973,
       "nombre": "Stuart Skinner",
       "sv": 0.88624,
-      "gsax": -2.8031586770716785,
+      "gsax": -2.823711190285735,
       "inicios": 22,
       "tiros": 589,
       "saves": 522
@@ -1975,7 +1975,7 @@
       "id": 8479361,
       "nombre": "Joseph Woll",
       "sv": 0.88484,
-      "gsax": -3.0484949832775783,
+      "gsax": -3.065767468915851,
       "inicios": 18,
       "tiros": 495,
       "saves": 438
@@ -1983,17 +1983,17 @@
     "VGK": {
       "id": 8479394,
       "nombre": "Carter Hart",
-      "sv": 0.88811,
-      "gsax": -1.242028985507261,
-      "inicios": 17,
-      "tiros": 429,
-      "saves": 381
+      "sv": 0.88314,
+      "gsax": -3.5136697447829306,
+      "inicios": 18,
+      "tiros": 445,
+      "saves": 393
     },
     "BOS": {
       "id": 8480280,
       "nombre": "Jeremy Swayman",
       "sv": 0.89386,
-      "gsax": 1.7227424749163447,
+      "gsax": 1.7017014469570313,
       "inicios": 22,
       "tiros": 603,
       "saves": 539
@@ -2002,7 +2002,7 @@
       "id": 8477424,
       "nombre": "Juuse Saros",
       "sv": 0.91033,
-      "gsax": 12.71735414344107,
+      "gsax": 12.694393950410813,
       "inicios": 22,
       "tiros": 658,
       "saves": 599
@@ -2011,7 +2011,7 @@
       "id": 8478872,
       "nombre": "Karel Vejmelka",
       "sv": 0.87548,
-      "gsax": -7.977629134150902,
+      "gsax": -7.995564604086383,
       "inicios": 20,
       "tiros": 514,
       "saves": 450
@@ -2019,12 +2019,12 @@
     "DAL": {
       "id": 8479979,
       "nombre": "Jake Oettinger",
-      "sv": 0.90838,
-      "gsax": 8.91337792642139,
-      "inicios": 22,
-      "tiros": 513,
-      "saves": 466
+      "sv": 0.91344,
+      "gsax": 12.164218715916547,
+      "inicios": 23,
+      "tiros": 543,
+      "saves": 496
     },
-    "_liga_sv": 0.891007060572278
+    "_liga_sv": 0.8910419544826583
   }
 }
