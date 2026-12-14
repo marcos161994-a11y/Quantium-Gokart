@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T06:58:24.788305-04:00",
+  "actualizado": "2026-12-13T22:27:16.035385-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-13",
   "umbral_alta": 0.68,
@@ -41,9 +41,10 @@
           "gsax": 5.28,
           "partidos": 9
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 1,
+        "ganador_real": "CAR"
       },
       {
         "id": "2026020528",
@@ -80,9 +81,10 @@
           "gsax": -4.1,
           "partidos": 15
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 1,
+        "ganador_real": "NYR"
       },
       {
         "id": "2026020529",
@@ -179,14 +181,14 @@
         "nombre_visita": "Sabres de Buffalo",
         "ganador": "OTT",
         "nombre_ganador": "Senators de Ottawa",
-        "probabilidad": 0.634,
-        "probabilidad_local": 0.634,
+        "probabilidad": 0.6351,
+        "probabilidad_local": 0.6351,
         "nivel": "media",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "OTT -175",
+        "casa": "Draft Kings",
+        "cuota_local": -175,
+        "cuota_visita": 145,
+        "prob_mercado_local": 0.6092,
         "portero_local": {
           "nombre": "Linus Ullmark",
           "estado": "expected",
@@ -196,16 +198,20 @@
           "partidos": 21
         },
         "portero_visita": {
-          "nombre": "Ukko-Pekka Luukkonen",
+          "nombre": "Colten Ellis",
           "estado": "expected",
-          "sv": 0.885,
-          "tiros": 487,
-          "gsax": -8.76,
-          "partidos": 19
+          "sv": 0.876,
+          "tiros": 258,
+          "gsax": -6.97,
+          "partidos": 11
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.634,
+        "portero_local_anterior": "Linus Ullmark",
+        "portero_visita_anterior": "Ukko-Pekka Luukkonen"
       },
       {
         "id": "2026020532",
@@ -218,14 +224,14 @@
         "nombre_visita": "Panthers de Florida",
         "ganador": "FLA",
         "nombre_ganador": "Panthers de Florida",
-        "probabilidad": 0.6222,
-        "probabilidad_local": 0.3778,
+        "probabilidad": 0.6025,
+        "probabilidad_local": 0.3975,
         "nivel": "media",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "FLA -135",
+        "casa": "Draft Kings",
+        "cuota_local": 114,
+        "cuota_visita": -135,
+        "prob_mercado_local": 0.4486,
         "portero_local": {
           "nombre": "Joseph Woll",
           "estado": "expected",
@@ -260,11 +266,11 @@
         "probabilidad": 0.5351,
         "probabilidad_local": 0.4649,
         "nivel": "baja",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "MTL -122",
+        "casa": "Draft Kings",
+        "cuota_local": -122,
+        "cuota_visita": 102,
+        "prob_mercado_local": 0.5261,
         "portero_local": {
           "nombre": "Jacob Fowler",
           "estado": "expected",
@@ -296,14 +302,14 @@
         "nombre_visita": "Mammoth de Utah",
         "ganador": "COL",
         "nombre_ganador": "Avalanche de Colorado",
-        "probabilidad": 0.656,
-        "probabilidad_local": 0.656,
+        "probabilidad": 0.6321,
+        "probabilidad_local": 0.6321,
         "nivel": "media",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "COL -148",
+        "casa": "Draft Kings",
+        "cuota_local": -148,
+        "cuota_visita": 124,
+        "prob_mercado_local": 0.5721,
         "portero_local": {
           "nombre": "Scott Wedgewood",
           "estado": "expected",
@@ -335,14 +341,14 @@
         "nombre_visita": "Canucks de Vancouver",
         "ganador": "SJS",
         "nombre_ganador": "Sharks de San José",
-        "probabilidad": 0.6213,
-        "probabilidad_local": 0.6213,
+        "probabilidad": 0.6342,
+        "probabilidad_local": 0.6342,
         "nivel": "media",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "SJS -218",
+        "casa": "Draft Kings",
+        "cuota_local": -218,
+        "cuota_visita": 180,
+        "prob_mercado_local": 0.6575,
         "portero_local": {
           "nombre": "Yaroslav Askarov",
           "estado": "expected",
@@ -401,9 +407,10 @@
         "gsax": 5.28,
         "partidos": 9
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 1,
+      "ganador_real": "CAR"
     },
     {
       "id": "2026020528",
@@ -440,9 +447,10 @@
         "gsax": -4.1,
         "partidos": 15
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 1,
+      "ganador_real": "NYR"
     },
     {
       "id": "2026020529",
@@ -3259,14 +3267,14 @@
   ],
   "record": {
     "alta": {
-      "aciertos": 7,
-      "total": 7,
+      "aciertos": 8,
+      "total": 8,
       "pct": 1.0
     },
     "media": {
-      "aciertos": 21,
-      "total": 39,
-      "pct": 0.5385
+      "aciertos": 22,
+      "total": 40,
+      "pct": 0.55
     },
     "baja": {
       "aciertos": 14,
