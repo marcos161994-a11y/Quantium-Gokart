@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T13:47:24.349941-04:00",
+  "actualizado": "2026-12-16T01:00:25.611686-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-15",
   "umbral_alta": 0.68,
@@ -41,13 +41,14 @@
           "gsax": 0.4,
           "partidos": 20
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null,
+        "estado": "final",
+        "periodo": "OT",
+        "acierto": 1,
         "portero_cambiado": true,
         "probabilidad_anterior": 0.5573,
         "portero_local_anterior": "Jeremy Swayman",
-        "portero_visita_anterior": "Akira Schmid"
+        "portero_visita_anterior": "Akira Schmid",
+        "ganador_real": "BOS"
       },
       {
         "id": "2026020537",
@@ -84,13 +85,14 @@
           "gsax": -12.56,
           "partidos": 19
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null,
+        "estado": "final",
+        "periodo": "OT",
+        "acierto": 1,
         "portero_cambiado": true,
         "probabilidad_anterior": 0.635,
         "portero_local_anterior": "Colten Ellis",
-        "portero_visita_anterior": "Dustin Wolf"
+        "portero_visita_anterior": "Dustin Wolf",
+        "ganador_real": "BUF"
       },
       {
         "id": "2026020539",
@@ -127,9 +129,10 @@
           "gsax": -3.13,
           "partidos": 9
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 0,
+        "ganador_real": "NYR"
       },
       {
         "id": "2026020540",
@@ -166,9 +169,10 @@
           "gsax": -2.23,
           "partidos": 24
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 0,
+        "ganador_real": "PIT"
       },
       {
         "id": "2026020541",
@@ -205,13 +209,14 @@
           "gsax": 4.34,
           "partidos": 19
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null,
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 1,
         "portero_cambiado": true,
         "probabilidad_anterior": 0.7209,
         "portero_local_anterior": "Cam Talbot",
-        "portero_visita_anterior": "Pyotr Kochetkov"
+        "portero_visita_anterior": "Pyotr Kochetkov",
+        "ganador_real": "CAR"
       },
       {
         "id": "2026020538",
@@ -248,13 +253,14 @@
           "gsax": -7.07,
           "partidos": 19
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null,
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 0,
         "portero_cambiado": true,
         "probabilidad_anterior": 0.5335,
         "portero_local_anterior": "John Gibson",
-        "portero_visita_anterior": "Darcy Kuemper"
+        "portero_visita_anterior": "Darcy Kuemper",
+        "ganador_real": "DET"
       },
       {
         "id": "2026020542",
@@ -291,9 +297,10 @@
           "gsax": -9.87,
           "partidos": 22
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "SO",
+        "acierto": 0,
+        "ganador_real": "WPG"
       },
       {
         "id": "2026020543",
@@ -330,9 +337,10 @@
           "gsax": -3.2,
           "partidos": 16
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "REG",
+        "acierto": 0,
+        "ganador_real": "SEA"
       },
       {
         "id": "2026020544",
@@ -369,9 +377,10 @@
           "gsax": 1.81,
           "partidos": 16
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "OT",
+        "acierto": 1,
+        "ganador_real": "MIN"
       },
       {
         "id": "2026020545",
@@ -408,9 +417,10 @@
           "gsax": 8.69,
           "partidos": 22
         },
-        "estado": "programado",
-        "periodo": "",
-        "acierto": null
+        "estado": "final",
+        "periodo": "OT",
+        "acierto": 1,
+        "ganador_real": "NYI"
       },
       {
         "id": "2026020546",
@@ -464,14 +474,14 @@
         "nombre_visita": "Rangers de Nueva York",
         "ganador": "PHI",
         "nombre_ganador": "Flyers de Filadelfia",
-        "probabilidad": 0.5031,
-        "probabilidad_local": 0.5031,
-        "nivel": "baja",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "probabilidad": 0.5931,
+        "probabilidad_local": 0.5931,
+        "nivel": "media",
+        "linea": "PHI -148",
+        "casa": "DraftKings",
+        "cuota_local": -148,
+        "cuota_visita": 124,
+        "prob_mercado_local": 0.5721,
         "portero_local": {
           "nombre": "Joseph Woll",
           "estado": "expected",
@@ -503,14 +513,14 @@
         "nombre_visita": "Islanders de Nueva York",
         "ganador": "COL",
         "nombre_ganador": "Avalanche de Colorado",
-        "probabilidad": 0.632,
-        "probabilidad_local": 0.632,
-        "nivel": "media",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "probabilidad": 0.7312,
+        "probabilidad_local": 0.7312,
+        "nivel": "alta",
+        "linea": "COL -265",
+        "casa": "DraftKings",
+        "cuota_local": -265,
+        "cuota_visita": 215,
+        "prob_mercado_local": 0.6958,
         "portero_local": {
           "nombre": "Scott Wedgewood",
           "estado": "expected",
@@ -545,11 +555,11 @@
         "probabilidad": 0.6858,
         "probabilidad_local": 0.6858,
         "nivel": "alta",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "ANA -265",
+        "casa": "DraftKings",
+        "cuota_local": -265,
+        "cuota_visita": 215,
+        "prob_mercado_local": 0.6958,
         "portero_local": {
           "nombre": "Lukas Dostal",
           "estado": "expected",
@@ -584,11 +594,11 @@
         "probabilidad": 0.7014,
         "probabilidad_local": 0.7014,
         "nivel": "alta",
-        "linea": "",
-        "casa": "",
-        "cuota_local": null,
-        "cuota_visita": null,
-        "prob_mercado_local": null,
+        "linea": "VGK -230",
+        "casa": "DraftKings",
+        "cuota_local": -230,
+        "cuota_visita": 190,
+        "prob_mercado_local": 0.669,
         "portero_local": {
           "nombre": "Carter Hart",
           "estado": "expected",
@@ -647,13 +657,14 @@
         "gsax": 0.4,
         "partidos": 20
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null,
+      "estado": "final",
+      "periodo": "OT",
+      "acierto": 1,
       "portero_cambiado": true,
       "probabilidad_anterior": 0.5573,
       "portero_local_anterior": "Jeremy Swayman",
-      "portero_visita_anterior": "Akira Schmid"
+      "portero_visita_anterior": "Akira Schmid",
+      "ganador_real": "BOS"
     },
     {
       "id": "2026020537",
@@ -690,13 +701,14 @@
         "gsax": -12.56,
         "partidos": 19
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null,
+      "estado": "final",
+      "periodo": "OT",
+      "acierto": 1,
       "portero_cambiado": true,
       "probabilidad_anterior": 0.635,
       "portero_local_anterior": "Colten Ellis",
-      "portero_visita_anterior": "Dustin Wolf"
+      "portero_visita_anterior": "Dustin Wolf",
+      "ganador_real": "BUF"
     },
     {
       "id": "2026020539",
@@ -733,9 +745,10 @@
         "gsax": -3.13,
         "partidos": 9
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 0,
+      "ganador_real": "NYR"
     },
     {
       "id": "2026020540",
@@ -772,9 +785,10 @@
         "gsax": -2.23,
         "partidos": 24
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 0,
+      "ganador_real": "PIT"
     },
     {
       "id": "2026020541",
@@ -811,13 +825,14 @@
         "gsax": 4.34,
         "partidos": 19
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null,
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 1,
       "portero_cambiado": true,
       "probabilidad_anterior": 0.7209,
       "portero_local_anterior": "Cam Talbot",
-      "portero_visita_anterior": "Pyotr Kochetkov"
+      "portero_visita_anterior": "Pyotr Kochetkov",
+      "ganador_real": "CAR"
     },
     {
       "id": "2026020538",
@@ -854,13 +869,14 @@
         "gsax": -7.07,
         "partidos": 19
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null,
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 0,
       "portero_cambiado": true,
       "probabilidad_anterior": 0.5335,
       "portero_local_anterior": "John Gibson",
-      "portero_visita_anterior": "Darcy Kuemper"
+      "portero_visita_anterior": "Darcy Kuemper",
+      "ganador_real": "DET"
     },
     {
       "id": "2026020542",
@@ -897,9 +913,10 @@
         "gsax": -9.87,
         "partidos": 22
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "SO",
+      "acierto": 0,
+      "ganador_real": "WPG"
     },
     {
       "id": "2026020543",
@@ -936,9 +953,10 @@
         "gsax": -3.2,
         "partidos": 16
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "REG",
+      "acierto": 0,
+      "ganador_real": "SEA"
     },
     {
       "id": "2026020544",
@@ -975,9 +993,10 @@
         "gsax": 1.81,
         "partidos": 16
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "OT",
+      "acierto": 1,
+      "ganador_real": "MIN"
     },
     {
       "id": "2026020545",
@@ -1014,9 +1033,10 @@
         "gsax": 8.69,
         "partidos": 22
       },
-      "estado": "programado",
-      "periodo": "",
-      "acierto": null
+      "estado": "final",
+      "periodo": "OT",
+      "acierto": 1,
+      "ganador_real": "NYI"
     },
     {
       "id": "2026020546",
@@ -4074,19 +4094,19 @@
   ],
   "record": {
     "alta": {
-      "aciertos": 8,
-      "total": 8,
-      "pct": 1.0
+      "aciertos": 10,
+      "total": 11,
+      "pct": 0.9091
     },
     "media": {
-      "aciertos": 23,
-      "total": 44,
-      "pct": 0.5227
+      "aciertos": 24,
+      "total": 47,
+      "pct": 0.5106
     },
     "baja": {
-      "aciertos": 14,
-      "total": 21,
-      "pct": 0.6667
+      "aciertos": 16,
+      "total": 25,
+      "pct": 0.64
     },
     "desde": "2026-10-27"
   }
