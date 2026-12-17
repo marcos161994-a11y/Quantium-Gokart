@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T13:22:58.962409-04:00",
+  "actualizado": "2026-12-17T17:24:00.656013-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-17",
   "umbral_alta": 0.68,
@@ -99,8 +99,8 @@
         "nombre_visita": "Kings de Los Ángeles",
         "ganador": "PIT",
         "nombre_ganador": "Penguins de Pittsburgh",
-        "probabilidad": 0.5529,
-        "probabilidad_local": 0.5529,
+        "probabilidad": 0.5543,
+        "probabilidad_local": 0.5543,
         "nivel": "media",
         "linea": "PIT -122",
         "casa": "DraftKings",
@@ -117,7 +117,7 @@
         },
         "portero_visita": {
           "nombre": "Darcy Kuemper",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8899,
           "tiros": 554,
           "gsax": -7.26,
@@ -259,8 +259,8 @@
         "nombre_visita": "Stars de Dallas",
         "ganador": "EDM",
         "nombre_ganador": "Oilers de Edmonton",
-        "probabilidad": 0.5526,
-        "probabilidad_local": 0.5526,
+        "probabilidad": 0.5721,
+        "probabilidad_local": 0.5721,
         "nivel": "media",
         "linea": "EDM -110",
         "casa": "DraftKings",
@@ -269,23 +269,27 @@
         "prob_mercado_local": 0.5,
         "portero_local": {
           "nombre": "Devon Levi",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9029,
           "tiros": 546,
           "gsax": -0.04,
           "partidos": 21
         },
         "portero_visita": {
-          "nombre": "Jake Oettinger",
-          "estado": "expected",
-          "sv": 0.9082,
-          "tiros": 588,
-          "gsax": 3.04,
-          "partidos": 26
+          "nombre": "Casey DeSmith",
+          "estado": "confirmed",
+          "sv": 0.875,
+          "tiros": 168,
+          "gsax": -4.7,
+          "partidos": 8
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5526,
+        "portero_local_anterior": "Devon Levi",
+        "portero_visita_anterior": "Jake Oettinger"
       },
       {
         "id": "2026020558",
@@ -298,8 +302,8 @@
         "nombre_visita": "Hurricanes de Carolina",
         "ganador": "CAR",
         "nombre_ganador": "Hurricanes de Carolina",
-        "probabilidad": 0.692,
-        "probabilidad_local": 0.308,
+        "probabilidad": 0.6934,
+        "probabilidad_local": 0.3066,
         "nivel": "alta",
         "linea": "CAR -198",
         "casa": "DraftKings",
@@ -308,23 +312,27 @@
         "prob_mercado_local": 0.3631,
         "portero_local": {
           "nombre": "Karel Vejmelka",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.883,
           "tiros": 581,
           "gsax": -11.64,
           "partidos": 24
         },
         "portero_visita": {
-          "nombre": "Pyotr Kochetkov",
-          "estado": "expected",
-          "sv": 0.9129,
-          "tiros": 402,
-          "gsax": 3.99,
-          "partidos": 20
+          "nombre": "Brandon Bussi",
+          "estado": "confirmed",
+          "sv": 0.9048,
+          "tiros": 336,
+          "gsax": 0.59,
+          "partidos": 13
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.692,
+        "portero_local_anterior": "Karel Vejmelka",
+        "portero_visita_anterior": "Pyotr Kochetkov"
       }
     ],
     "2026-12-18": [
@@ -538,8 +546,8 @@
         "nombre_visita": "Ducks de Anaheim",
         "ganador": "MIN",
         "nombre_ganador": "Wild de Minnesota",
-        "probabilidad": 0.6999,
-        "probabilidad_local": 0.6999,
+        "probabilidad": 0.6879,
+        "probabilidad_local": 0.6879,
         "nivel": "alta",
         "linea": "MIN -218",
         "casa": "DraftKings",
@@ -547,12 +555,12 @@
         "cuota_visita": 180,
         "prob_mercado_local": 0.6575,
         "portero_local": {
-          "nombre": "Jesper Wallstedt",
-          "estado": "expected",
-          "sv": 0.9102,
-          "tiros": 757,
-          "gsax": 5.43,
-          "partidos": 30
+          "nombre": "Filip Gustavsson",
+          "estado": "confirmed",
+          "sv": 0.8649,
+          "tiros": 74,
+          "gsax": -2.82,
+          "partidos": 4
         },
         "portero_visita": {
           "nombre": "Ville Husso",
@@ -564,7 +572,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6999,
+        "portero_local_anterior": "Jesper Wallstedt",
+        "portero_visita_anterior": "Ville Husso"
       },
       {
         "id": "2026020565",
@@ -740,8 +752,8 @@
       "nombre_visita": "Kings de Los Ángeles",
       "ganador": "PIT",
       "nombre_ganador": "Penguins de Pittsburgh",
-      "probabilidad": 0.5529,
-      "probabilidad_local": 0.5529,
+      "probabilidad": 0.5543,
+      "probabilidad_local": 0.5543,
       "nivel": "media",
       "linea": "PIT -122",
       "casa": "DraftKings",
@@ -758,7 +770,7 @@
       },
       "portero_visita": {
         "nombre": "Darcy Kuemper",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8899,
         "tiros": 554,
         "gsax": -7.26,
@@ -900,8 +912,8 @@
       "nombre_visita": "Stars de Dallas",
       "ganador": "EDM",
       "nombre_ganador": "Oilers de Edmonton",
-      "probabilidad": 0.5526,
-      "probabilidad_local": 0.5526,
+      "probabilidad": 0.5721,
+      "probabilidad_local": 0.5721,
       "nivel": "media",
       "linea": "EDM -110",
       "casa": "DraftKings",
@@ -910,23 +922,27 @@
       "prob_mercado_local": 0.5,
       "portero_local": {
         "nombre": "Devon Levi",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9029,
         "tiros": 546,
         "gsax": -0.04,
         "partidos": 21
       },
       "portero_visita": {
-        "nombre": "Jake Oettinger",
-        "estado": "expected",
-        "sv": 0.9082,
-        "tiros": 588,
-        "gsax": 3.04,
-        "partidos": 26
+        "nombre": "Casey DeSmith",
+        "estado": "confirmed",
+        "sv": 0.875,
+        "tiros": 168,
+        "gsax": -4.7,
+        "partidos": 8
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.5526,
+      "portero_local_anterior": "Devon Levi",
+      "portero_visita_anterior": "Jake Oettinger"
     },
     {
       "id": "2026020558",
@@ -939,8 +955,8 @@
       "nombre_visita": "Hurricanes de Carolina",
       "ganador": "CAR",
       "nombre_ganador": "Hurricanes de Carolina",
-      "probabilidad": 0.692,
-      "probabilidad_local": 0.308,
+      "probabilidad": 0.6934,
+      "probabilidad_local": 0.3066,
       "nivel": "alta",
       "linea": "CAR -198",
       "casa": "DraftKings",
@@ -949,23 +965,27 @@
       "prob_mercado_local": 0.3631,
       "portero_local": {
         "nombre": "Karel Vejmelka",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.883,
         "tiros": 581,
         "gsax": -11.64,
         "partidos": 24
       },
       "portero_visita": {
-        "nombre": "Pyotr Kochetkov",
-        "estado": "expected",
-        "sv": 0.9129,
-        "tiros": 402,
-        "gsax": 3.99,
-        "partidos": 20
+        "nombre": "Brandon Bussi",
+        "estado": "confirmed",
+        "sv": 0.9048,
+        "tiros": 336,
+        "gsax": 0.59,
+        "partidos": 13
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.692,
+      "portero_local_anterior": "Karel Vejmelka",
+      "portero_visita_anterior": "Pyotr Kochetkov"
     }
   ],
   "vivo": [
