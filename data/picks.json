@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T23:23:43.499056-04:00",
+  "actualizado": "2026-12-18T05:55:37.330740-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-17",
   "umbral_alta": 0.68,
@@ -589,8 +589,8 @@
         "nombre_visita": "Hurricanes de Carolina",
         "ganador": "CAR",
         "nombre_ganador": "Hurricanes de Carolina",
-        "probabilidad": 0.5696,
-        "probabilidad_local": 0.4304,
+        "probabilidad": 0.5724,
+        "probabilidad_local": 0.4276,
         "nivel": "media",
         "linea": "CAR -122",
         "casa": "DraftKings",
@@ -608,10 +608,10 @@
         "portero_visita": {
           "nombre": "Brandon Bussi",
           "estado": "expected",
-          "sv": 0.9048,
-          "tiros": 336,
-          "gsax": 0.59,
-          "partidos": 13
+          "sv": 0.9093,
+          "tiros": 364,
+          "gsax": 2.31,
+          "partidos": 14
         },
         "estado": "programado",
         "periodo": "",
