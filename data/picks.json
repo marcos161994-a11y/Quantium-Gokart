@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:55:33.252149-04:00",
+  "actualizado": "2026-12-18T19:58:23.820435-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-18",
   "umbral_alta": 0.68,
@@ -99,8 +99,8 @@
         "nombre_visita": "Red Wings de Detroit",
         "ganador": "PHI",
         "nombre_ganador": "Flyers de Filadelfia",
-        "probabilidad": 0.6334,
-        "probabilidad_local": 0.6334,
+        "probabilidad": 0.6606,
+        "probabilidad_local": 0.6606,
         "nivel": "media",
         "linea": "PHI -166",
         "casa": "DraftKings",
@@ -116,16 +116,20 @@
           "partidos": 21
         },
         "portero_visita": {
-          "nombre": "Daniil Tarasov",
-          "estado": "expected",
-          "sv": 0.8937,
-          "tiros": 367,
-          "gsax": -3.4,
-          "partidos": 16
+          "nombre": "John Gibson",
+          "estado": "confirmed",
+          "sv": 0.8612,
+          "tiros": 389,
+          "gsax": -16.27,
+          "partidos": 18
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6334,
+        "portero_local_anterior": "Joseph Woll",
+        "portero_visita_anterior": "Daniil Tarasov"
       },
       {
         "id": "2026020563",
@@ -138,8 +142,8 @@
         "nombre_visita": "Kraken de Seattle",
         "ganador": "PIT",
         "nombre_ganador": "Penguins de Pittsburgh",
-        "probabilidad": 0.5592,
-        "probabilidad_local": 0.5592,
+        "probabilidad": 0.5604,
+        "probabilidad_local": 0.5604,
         "nivel": "media",
         "linea": "PIT -192",
         "casa": "DraftKings",
@@ -148,7 +152,7 @@
         "prob_mercado_local": 0.6309,
         "portero_local": {
           "nombre": "Arturs Silovs",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8801,
           "tiros": 517,
           "gsax": -11.85,
@@ -156,7 +160,7 @@
         },
         "portero_visita": {
           "nombre": "Joey Daccord",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8738,
           "tiros": 428,
           "gsax": -12.48,
@@ -799,8 +803,8 @@
       "nombre_visita": "Red Wings de Detroit",
       "ganador": "PHI",
       "nombre_ganador": "Flyers de Filadelfia",
-      "probabilidad": 0.6334,
-      "probabilidad_local": 0.6334,
+      "probabilidad": 0.6606,
+      "probabilidad_local": 0.6606,
       "nivel": "media",
       "linea": "PHI -166",
       "casa": "DraftKings",
@@ -816,16 +820,20 @@
         "partidos": 21
       },
       "portero_visita": {
-        "nombre": "Daniil Tarasov",
-        "estado": "expected",
-        "sv": 0.8937,
-        "tiros": 367,
-        "gsax": -3.4,
-        "partidos": 16
+        "nombre": "John Gibson",
+        "estado": "confirmed",
+        "sv": 0.8612,
+        "tiros": 389,
+        "gsax": -16.27,
+        "partidos": 18
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.6334,
+      "portero_local_anterior": "Joseph Woll",
+      "portero_visita_anterior": "Daniil Tarasov"
     },
     {
       "id": "2026020563",
@@ -838,8 +846,8 @@
       "nombre_visita": "Kraken de Seattle",
       "ganador": "PIT",
       "nombre_ganador": "Penguins de Pittsburgh",
-      "probabilidad": 0.5592,
-      "probabilidad_local": 0.5592,
+      "probabilidad": 0.5604,
+      "probabilidad_local": 0.5604,
       "nivel": "media",
       "linea": "PIT -192",
       "casa": "DraftKings",
@@ -848,7 +856,7 @@
       "prob_mercado_local": 0.6309,
       "portero_local": {
         "nombre": "Arturs Silovs",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8801,
         "tiros": 517,
         "gsax": -11.85,
@@ -856,7 +864,7 @@
       },
       "portero_visita": {
         "nombre": "Joey Daccord",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8738,
         "tiros": 428,
         "gsax": -12.48,
