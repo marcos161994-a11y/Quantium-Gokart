@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T12:58:59.878854-04:00",
+  "actualizado": "2026-12-18T16:55:33.252149-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-18",
   "umbral_alta": 0.68,
@@ -175,10 +175,10 @@
         "equipo_visita": "MTL",
         "nombre_local": "Sabres de Buffalo",
         "nombre_visita": "Canadiens de Montreal",
-        "ganador": "MTL",
-        "nombre_ganador": "Canadiens de Montreal",
-        "probabilidad": 0.5064,
-        "probabilidad_local": 0.4936,
+        "ganador": "BUF",
+        "nombre_ganador": "Sabres de Buffalo",
+        "probabilidad": 0.5154,
+        "probabilidad_local": 0.5154,
         "nivel": "baja",
         "linea": "MTL -122",
         "casa": "DraftKings",
@@ -194,12 +194,12 @@
           "partidos": 12
         },
         "portero_visita": {
-          "nombre": "Jacob Fowler",
-          "estado": "expected",
-          "sv": 0.9067,
-          "tiros": 579,
-          "gsax": 2.16,
-          "partidos": 21
+          "nombre": "Jakub Dobes",
+          "estado": "confirmed",
+          "sv": 0.8717,
+          "tiros": 343,
+          "gsax": -10.73,
+          "partidos": 14
         },
         "estado": "programado",
         "periodo": "",
@@ -220,8 +220,8 @@
         "nombre_visita": "Ducks de Anaheim",
         "ganador": "MIN",
         "nombre_ganador": "Wild de Minnesota",
-        "probabilidad": 0.6879,
-        "probabilidad_local": 0.6879,
+        "probabilidad": 0.6922,
+        "probabilidad_local": 0.6922,
         "nivel": "alta",
         "linea": "MIN -192",
         "casa": "DraftKings",
@@ -238,7 +238,7 @@
         },
         "portero_visita": {
           "nombre": "Ville Husso",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8673,
           "tiros": 294,
           "gsax": -10.48,
@@ -263,8 +263,8 @@
         "nombre_visita": "Hurricanes de Carolina",
         "ganador": "COL",
         "nombre_ganador": "Avalanche de Colorado",
-        "probabilidad": 0.5306,
-        "probabilidad_local": 0.5306,
+        "probabilidad": 0.5281,
+        "probabilidad_local": 0.5281,
         "nivel": "baja",
         "linea": "CAR -120",
         "casa": "DraftKings",
@@ -273,23 +273,27 @@
         "prob_mercado_local": 0.4783,
         "portero_local": {
           "nombre": "Scott Wedgewood",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8916,
           "tiros": 286,
           "gsax": -3.26,
           "partidos": 11
         },
         "portero_visita": {
-          "nombre": "Brandon Bussi",
+          "nombre": "Pyotr Kochetkov",
           "estado": "expected",
-          "sv": 0.9093,
-          "tiros": 364,
-          "gsax": 2.31,
-          "partidos": 14
+          "sv": 0.9129,
+          "tiros": 402,
+          "gsax": 3.99,
+          "partidos": 20
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5306,
+        "portero_local_anterior": "Scott Wedgewood",
+        "portero_visita_anterior": "Brandon Bussi"
       },
       {
         "id": "2026020566",
@@ -302,8 +306,8 @@
         "nombre_visita": "Islanders de Nueva York",
         "ganador": "VGK",
         "nombre_ganador": "Golden Knights de Vegas",
-        "probabilidad": 0.6062,
-        "probabilidad_local": 0.6062,
+        "probabilidad": 0.596,
+        "probabilidad_local": 0.596,
         "nivel": "media",
         "linea": "VGK -185",
         "casa": "DraftKings",
@@ -312,7 +316,7 @@
         "prob_mercado_local": 0.6225,
         "portero_local": {
           "nombre": "Carter Hart",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8831,
           "tiros": 445,
           "gsax": -8.84,
@@ -320,7 +324,7 @@
         },
         "portero_visita": {
           "nombre": "Ilya Sorokin",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.917,
           "tiros": 675,
           "gsax": 9.48,
@@ -343,8 +347,8 @@
         "nombre_visita": "Bruins de Boston",
         "ganador": "NJD",
         "nombre_ganador": "Devils de New Jersey",
-        "probabilidad": 0.6206,
-        "probabilidad_local": 0.6206,
+        "probabilidad": 0.5964,
+        "probabilidad_local": 0.5964,
         "nivel": "media",
         "linea": "NJD -185",
         "casa": "DraftKings",
@@ -360,16 +364,20 @@
           "partidos": 19
         },
         "portero_visita": {
-          "nombre": "Jeremy Swayman",
-          "estado": "expected",
-          "sv": 0.8854,
-          "tiros": 672,
-          "gsax": -11.82,
-          "partidos": 25
+          "nombre": "Michael DiPietro",
+          "estado": "confirmed",
+          "sv": 0.9233,
+          "tiros": 287,
+          "gsax": 5.84,
+          "partidos": 11
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6206,
+        "portero_local_anterior": "Connor Hellebuyck",
+        "portero_visita_anterior": "Jeremy Swayman"
       },
       {
         "id": "2026020568",
@@ -421,8 +429,8 @@
         "nombre_visita": "Mammoth de Utah",
         "ganador": "EDM",
         "nombre_ganador": "Oilers de Edmonton",
-        "probabilidad": 0.6203,
-        "probabilidad_local": 0.6203,
+        "probabilidad": 0.6234,
+        "probabilidad_local": 0.6234,
         "nivel": "media",
         "linea": "EDM -135",
         "casa": "DraftKings",
@@ -430,12 +438,12 @@
         "cuota_visita": 114,
         "prob_mercado_local": 0.5514,
         "portero_local": {
-          "nombre": "Devon Levi",
-          "estado": "expected",
-          "sv": 0.9049,
-          "tiros": 568,
-          "gsax": 1.1,
-          "partidos": 22
+          "nombre": "Tristan Jarry",
+          "estado": "confirmed",
+          "sv": 0.9106,
+          "tiros": 358,
+          "gsax": 2.73,
+          "partidos": 13
         },
         "portero_visita": {
           "nombre": "Karel Vejmelka",
@@ -447,7 +455,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6203,
+        "portero_local_anterior": "Devon Levi",
+        "portero_visita_anterior": "Karel Vejmelka"
       },
       {
         "id": "2026020570",
@@ -538,9 +550,9 @@
         "nombre_visita": "Kings de Los Ángeles",
         "ganador": "CBJ",
         "nombre_ganador": "Blue Jackets de Columbus",
-        "probabilidad": 0.5504,
-        "probabilidad_local": 0.5504,
-        "nivel": "media",
+        "probabilidad": 0.5373,
+        "probabilidad_local": 0.5373,
+        "nivel": "baja",
         "linea": "CBJ -118",
         "casa": "DraftKings",
         "cuota_local": -118,
@@ -555,16 +567,20 @@
           "partidos": 19
         },
         "portero_visita": {
-          "nombre": "Darcy Kuemper",
+          "nombre": "Anton Forsberg",
           "estado": "expected",
-          "sv": 0.8879,
-          "tiros": 562,
-          "gsax": -8.49,
-          "partidos": 21
+          "sv": 0.9062,
+          "tiros": 320,
+          "gsax": 1.04,
+          "partidos": 13
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5504,
+        "portero_local_anterior": "Cam Talbot",
+        "portero_visita_anterior": "Darcy Kuemper"
       },
       {
         "id": "2026020573",
@@ -577,8 +593,8 @@
         "nombre_visita": "Canadiens de Montreal",
         "ganador": "MIN",
         "nombre_ganador": "Wild de Minnesota",
-        "probabilidad": 0.6029,
-        "probabilidad_local": 0.6029,
+        "probabilidad": 0.5832,
+        "probabilidad_local": 0.5832,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -594,16 +610,20 @@
           "partidos": 30
         },
         "portero_visita": {
-          "nombre": "Jakub Dobes",
-          "estado": "expected",
-          "sv": 0.8717,
-          "tiros": 343,
-          "gsax": -10.73,
-          "partidos": 14
+          "nombre": "Jacob Fowler",
+          "estado": "confirmed",
+          "sv": 0.9067,
+          "tiros": 579,
+          "gsax": 2.16,
+          "partidos": 21
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6029,
+        "portero_local_anterior": "Jesper Wallstedt",
+        "portero_visita_anterior": "Jakub Dobes"
       },
       {
         "id": "2026020574",
@@ -855,10 +875,10 @@
       "equipo_visita": "MTL",
       "nombre_local": "Sabres de Buffalo",
       "nombre_visita": "Canadiens de Montreal",
-      "ganador": "MTL",
-      "nombre_ganador": "Canadiens de Montreal",
-      "probabilidad": 0.5064,
-      "probabilidad_local": 0.4936,
+      "ganador": "BUF",
+      "nombre_ganador": "Sabres de Buffalo",
+      "probabilidad": 0.5154,
+      "probabilidad_local": 0.5154,
       "nivel": "baja",
       "linea": "MTL -122",
       "casa": "DraftKings",
@@ -874,12 +894,12 @@
         "partidos": 12
       },
       "portero_visita": {
-        "nombre": "Jacob Fowler",
-        "estado": "expected",
-        "sv": 0.9067,
-        "tiros": 579,
-        "gsax": 2.16,
-        "partidos": 21
+        "nombre": "Jakub Dobes",
+        "estado": "confirmed",
+        "sv": 0.8717,
+        "tiros": 343,
+        "gsax": -10.73,
+        "partidos": 14
       },
       "estado": "programado",
       "periodo": "",
@@ -900,8 +920,8 @@
       "nombre_visita": "Ducks de Anaheim",
       "ganador": "MIN",
       "nombre_ganador": "Wild de Minnesota",
-      "probabilidad": 0.6879,
-      "probabilidad_local": 0.6879,
+      "probabilidad": 0.6922,
+      "probabilidad_local": 0.6922,
       "nivel": "alta",
       "linea": "MIN -192",
       "casa": "DraftKings",
@@ -918,7 +938,7 @@
       },
       "portero_visita": {
         "nombre": "Ville Husso",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8673,
         "tiros": 294,
         "gsax": -10.48,
@@ -943,8 +963,8 @@
       "nombre_visita": "Hurricanes de Carolina",
       "ganador": "COL",
       "nombre_ganador": "Avalanche de Colorado",
-      "probabilidad": 0.5306,
-      "probabilidad_local": 0.5306,
+      "probabilidad": 0.5281,
+      "probabilidad_local": 0.5281,
       "nivel": "baja",
       "linea": "CAR -120",
       "casa": "DraftKings",
@@ -953,23 +973,27 @@
       "prob_mercado_local": 0.4783,
       "portero_local": {
         "nombre": "Scott Wedgewood",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8916,
         "tiros": 286,
         "gsax": -3.26,
         "partidos": 11
       },
       "portero_visita": {
-        "nombre": "Brandon Bussi",
+        "nombre": "Pyotr Kochetkov",
         "estado": "expected",
-        "sv": 0.9093,
-        "tiros": 364,
-        "gsax": 2.31,
-        "partidos": 14
+        "sv": 0.9129,
+        "tiros": 402,
+        "gsax": 3.99,
+        "partidos": 20
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.5306,
+      "portero_local_anterior": "Scott Wedgewood",
+      "portero_visita_anterior": "Brandon Bussi"
     },
     {
       "id": "2026020566",
@@ -982,8 +1006,8 @@
       "nombre_visita": "Islanders de Nueva York",
       "ganador": "VGK",
       "nombre_ganador": "Golden Knights de Vegas",
-      "probabilidad": 0.6062,
-      "probabilidad_local": 0.6062,
+      "probabilidad": 0.596,
+      "probabilidad_local": 0.596,
       "nivel": "media",
       "linea": "VGK -185",
       "casa": "DraftKings",
@@ -992,7 +1016,7 @@
       "prob_mercado_local": 0.6225,
       "portero_local": {
         "nombre": "Carter Hart",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8831,
         "tiros": 445,
         "gsax": -8.84,
@@ -1000,7 +1024,7 @@
       },
       "portero_visita": {
         "nombre": "Ilya Sorokin",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.917,
         "tiros": 675,
         "gsax": 9.48,
