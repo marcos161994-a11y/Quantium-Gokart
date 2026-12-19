@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T15:54:23.521650-04:00",
+  "actualizado": "2026-12-19T18:37:27.108844-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-19",
   "umbral_alta": 0.68,
@@ -696,8 +696,8 @@
         "nombre_visita": "Kraken de Seattle",
         "ganador": "COL",
         "nombre_ganador": "Avalanche de Colorado",
-        "probabilidad": 0.7012,
-        "probabilidad_local": 0.7012,
+        "probabilidad": 0.7079,
+        "probabilidad_local": 0.7079,
         "nivel": "alta",
         "linea": "",
         "casa": "",
@@ -705,12 +705,12 @@
         "cuota_visita": null,
         "prob_mercado_local": null,
         "portero_local": {
-          "nombre": "Scott Wedgewood",
-          "estado": "expected",
-          "sv": 0.8906,
-          "tiros": 320,
-          "gsax": -3.96,
-          "partidos": 12
+          "nombre": "Ilya Nabokov",
+          "estado": "confirmed",
+          "sv": 0.9057,
+          "tiros": 106,
+          "gsax": 0.28,
+          "partidos": 4
         },
         "portero_visita": {
           "nombre": "Philipp Grubauer",
@@ -722,7 +722,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.7012,
+        "portero_local_anterior": "Scott Wedgewood",
+        "portero_visita_anterior": "Philipp Grubauer"
       }
     ]
   },
