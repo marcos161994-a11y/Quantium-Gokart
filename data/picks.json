@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T11:52:17.234102-04:00",
+  "actualizado": "2026-12-19T12:07:23.201159-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-19",
   "umbral_alta": 0.68,
@@ -17,8 +17,8 @@
         "nombre_visita": "Bruins de Boston",
         "ganador": "NJD",
         "nombre_ganador": "Devils de New Jersey",
-        "probabilidad": 0.5964,
-        "probabilidad_local": 0.5964,
+        "probabilidad": 0.5621,
+        "probabilidad_local": 0.5621,
         "nivel": "media",
         "linea": "NJD -185",
         "casa": "Draft Kings",
@@ -26,12 +26,12 @@
         "cuota_visita": 154,
         "prob_mercado_local": 0.6225,
         "portero_local": {
-          "nombre": "Connor Hellebuyck",
-          "estado": "expected",
-          "sv": 0.9126,
-          "tiros": 469,
-          "gsax": 4.49,
-          "partidos": 19
+          "nombre": "Jake Allen",
+          "estado": "confirmed",
+          "sv": 0.8757,
+          "tiros": 346,
+          "gsax": -9.44,
+          "partidos": 13
         },
         "portero_visita": {
           "nombre": "Michael DiPietro",
@@ -70,7 +70,7 @@
         "prob_mercado_local": 0.6958,
         "portero_local": {
           "nombre": "Jacob Markstrom",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9028,
           "tiros": 535,
           "gsax": -0.11,
@@ -220,8 +220,8 @@
         "nombre_visita": "Kings de Los Ángeles",
         "ganador": "CBJ",
         "nombre_ganador": "Blue Jackets de Columbus",
-        "probabilidad": 0.5373,
-        "probabilidad_local": 0.5373,
+        "probabilidad": 0.5321,
+        "probabilidad_local": 0.5321,
         "nivel": "baja",
         "linea": "CBJ -115",
         "casa": "Draft Kings",
@@ -229,12 +229,12 @@
         "cuota_visita": -105,
         "prob_mercado_local": 0.5108,
         "portero_local": {
-          "nombre": "Cam Talbot",
+          "nombre": "Jet Greaves",
           "estado": "expected",
-          "sv": 0.8978,
-          "tiros": 489,
-          "gsax": -2.57,
-          "partidos": 19
+          "sv": 0.8901,
+          "tiros": 446,
+          "gsax": -5.74,
+          "partidos": 17
         },
         "portero_visita": {
           "nombre": "Anton Forsberg",
@@ -726,8 +726,8 @@
       "nombre_visita": "Bruins de Boston",
       "ganador": "NJD",
       "nombre_ganador": "Devils de New Jersey",
-      "probabilidad": 0.5964,
-      "probabilidad_local": 0.5964,
+      "probabilidad": 0.5621,
+      "probabilidad_local": 0.5621,
       "nivel": "media",
       "linea": "NJD -185",
       "casa": "Draft Kings",
@@ -735,12 +735,12 @@
       "cuota_visita": 154,
       "prob_mercado_local": 0.6225,
       "portero_local": {
-        "nombre": "Connor Hellebuyck",
-        "estado": "expected",
-        "sv": 0.9126,
-        "tiros": 469,
-        "gsax": 4.49,
-        "partidos": 19
+        "nombre": "Jake Allen",
+        "estado": "confirmed",
+        "sv": 0.8757,
+        "tiros": 346,
+        "gsax": -9.44,
+        "partidos": 13
       },
       "portero_visita": {
         "nombre": "Michael DiPietro",
@@ -779,7 +779,7 @@
       "prob_mercado_local": 0.6958,
       "portero_local": {
         "nombre": "Jacob Markstrom",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9028,
         "tiros": 535,
         "gsax": -0.11,
@@ -929,8 +929,8 @@
       "nombre_visita": "Kings de Los Ángeles",
       "ganador": "CBJ",
       "nombre_ganador": "Blue Jackets de Columbus",
-      "probabilidad": 0.5373,
-      "probabilidad_local": 0.5373,
+      "probabilidad": 0.5321,
+      "probabilidad_local": 0.5321,
       "nivel": "baja",
       "linea": "CBJ -115",
       "casa": "Draft Kings",
@@ -938,12 +938,12 @@
       "cuota_visita": -105,
       "prob_mercado_local": 0.5108,
       "portero_local": {
-        "nombre": "Cam Talbot",
+        "nombre": "Jet Greaves",
         "estado": "expected",
-        "sv": 0.8978,
-        "tiros": 489,
-        "gsax": -2.57,
-        "partidos": 19
+        "sv": 0.8901,
+        "tiros": 446,
+        "gsax": -5.74,
+        "partidos": 17
       },
       "portero_visita": {
         "nombre": "Anton Forsberg",
