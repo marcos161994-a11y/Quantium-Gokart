@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T12:07:23.201159-04:00",
+  "actualizado": "2026-12-19T15:54:23.521650-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-19",
   "umbral_alta": 0.68,
@@ -142,8 +142,8 @@
         "nombre_visita": "Lightning de Tampa Bay",
         "ganador": "TBL",
         "nombre_ganador": "Lightning de Tampa Bay",
-        "probabilidad": 0.5919,
-        "probabilidad_local": 0.4081,
+        "probabilidad": 0.5808,
+        "probabilidad_local": 0.4192,
         "nivel": "media",
         "linea": "TBL -148",
         "casa": "Draft Kings",
@@ -159,16 +159,20 @@
           "partidos": 18
         },
         "portero_visita": {
-          "nombre": "Andrei Vasilevskiy",
-          "estado": "expected",
-          "sv": 0.8967,
-          "tiros": 581,
-          "gsax": -3.64,
-          "partidos": 25
+          "nombre": "Dennis Hildeby",
+          "estado": "confirmed",
+          "sv": 0.8703,
+          "tiros": 239,
+          "gsax": -7.82,
+          "partidos": 10
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5919,
+        "portero_local_anterior": "Anthony Stolarz",
+        "portero_visita_anterior": "Andrei Vasilevskiy"
       },
       {
         "id": "2026020571",
@@ -191,7 +195,7 @@
         "prob_mercado_local": 0.6092,
         "portero_local": {
           "nombre": "Logan Thompson",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8898,
           "tiros": 608,
           "gsax": -8.02,
@@ -220,8 +224,8 @@
         "nombre_visita": "Kings de Los Ángeles",
         "ganador": "CBJ",
         "nombre_ganador": "Blue Jackets de Columbus",
-        "probabilidad": 0.5321,
-        "probabilidad_local": 0.5321,
+        "probabilidad": 0.5276,
+        "probabilidad_local": 0.5276,
         "nivel": "baja",
         "linea": "CBJ -115",
         "casa": "Draft Kings",
@@ -230,7 +234,7 @@
         "prob_mercado_local": 0.5108,
         "portero_local": {
           "nombre": "Jet Greaves",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8901,
           "tiros": 446,
           "gsax": -5.74,
@@ -238,7 +242,7 @@
         },
         "portero_visita": {
           "nombre": "Anton Forsberg",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9062,
           "tiros": 320,
           "gsax": 1.04,
@@ -306,8 +310,8 @@
         "nombre_visita": "Stars de Dallas",
         "ganador": "DAL",
         "nombre_ganador": "Stars de Dallas",
-        "probabilidad": 0.5337,
-        "probabilidad_local": 0.4663,
+        "probabilidad": 0.5394,
+        "probabilidad_local": 0.4606,
         "nivel": "baja",
         "linea": "DAL -142",
         "casa": "Draft Kings",
@@ -316,7 +320,7 @@
         "prob_mercado_local": 0.4365,
         "portero_local": {
           "nombre": "Stuart Skinner",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.891,
           "tiros": 624,
           "gsax": -7.47,
@@ -324,7 +328,7 @@
         },
         "portero_visita": {
           "nombre": "Jake Oettinger",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9082,
           "tiros": 588,
           "gsax": 3.04,
@@ -345,8 +349,8 @@
         "nombre_visita": "Sharks de San José",
         "ganador": "SJS",
         "nombre_ganador": "Sharks de San José",
-        "probabilidad": 0.6138,
-        "probabilidad_local": 0.3862,
+        "probabilidad": 0.6171,
+        "probabilidad_local": 0.3829,
         "nivel": "media",
         "linea": "SJS -162",
         "casa": "Draft Kings",
@@ -355,7 +359,7 @@
         "prob_mercado_local": 0.4066,
         "portero_local": {
           "nombre": "Leevi Merilainen",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8763,
           "tiros": 695,
           "gsax": -18.59,
@@ -363,7 +367,7 @@
         },
         "portero_visita": {
           "nombre": "Yaroslav Askarov",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8866,
           "tiros": 732,
           "gsax": -12.0,
@@ -450,8 +454,8 @@
         "nombre_visita": "Lightning de Tampa Bay",
         "ganador": "TBL",
         "nombre_ganador": "Lightning de Tampa Bay",
-        "probabilidad": 0.6094,
-        "probabilidad_local": 0.3906,
+        "probabilidad": 0.5953,
+        "probabilidad_local": 0.4047,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -467,16 +471,20 @@
           "partidos": 19
         },
         "portero_visita": {
-          "nombre": "Dennis Hildeby",
+          "nombre": "Mads Sogaard",
           "estado": "expected",
-          "sv": 0.8703,
-          "tiros": 239,
-          "gsax": -7.82,
-          "partidos": 10
+          "sv": null,
+          "tiros": null,
+          "gsax": null,
+          "partidos": null
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6094,
+        "portero_local_anterior": "John Gibson",
+        "portero_visita_anterior": "Dennis Hildeby"
       },
       {
         "id": "2026020580",
@@ -567,8 +575,8 @@
         "nombre_visita": "Predators de Nashville",
         "ganador": "NJD",
         "nombre_ganador": "Devils de New Jersey",
-        "probabilidad": 0.5784,
-        "probabilidad_local": 0.5784,
+        "probabilidad": 0.601,
+        "probabilidad_local": 0.601,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -576,12 +584,12 @@
         "cuota_visita": null,
         "prob_mercado_local": null,
         "portero_local": {
-          "nombre": "Jake Allen",
+          "nombre": "Connor Hellebuyck",
           "estado": "expected",
-          "sv": 0.8757,
-          "tiros": 346,
-          "gsax": -9.44,
-          "partidos": 13
+          "sv": 0.9126,
+          "tiros": 469,
+          "gsax": 4.49,
+          "partidos": 19
         },
         "portero_visita": {
           "nombre": "Juuse Saros",
@@ -593,7 +601,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5784,
+        "portero_local_anterior": "Jake Allen",
+        "portero_visita_anterior": "Juuse Saros"
       },
       {
         "id": "2026020582",
@@ -851,8 +863,8 @@
       "nombre_visita": "Lightning de Tampa Bay",
       "ganador": "TBL",
       "nombre_ganador": "Lightning de Tampa Bay",
-      "probabilidad": 0.5919,
-      "probabilidad_local": 0.4081,
+      "probabilidad": 0.5808,
+      "probabilidad_local": 0.4192,
       "nivel": "media",
       "linea": "TBL -148",
       "casa": "Draft Kings",
@@ -868,16 +880,20 @@
         "partidos": 18
       },
       "portero_visita": {
-        "nombre": "Andrei Vasilevskiy",
-        "estado": "expected",
-        "sv": 0.8967,
-        "tiros": 581,
-        "gsax": -3.64,
-        "partidos": 25
+        "nombre": "Dennis Hildeby",
+        "estado": "confirmed",
+        "sv": 0.8703,
+        "tiros": 239,
+        "gsax": -7.82,
+        "partidos": 10
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.5919,
+      "portero_local_anterior": "Anthony Stolarz",
+      "portero_visita_anterior": "Andrei Vasilevskiy"
     },
     {
       "id": "2026020571",
@@ -900,7 +916,7 @@
       "prob_mercado_local": 0.6092,
       "portero_local": {
         "nombre": "Logan Thompson",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8898,
         "tiros": 608,
         "gsax": -8.02,
@@ -929,8 +945,8 @@
       "nombre_visita": "Kings de Los Ángeles",
       "ganador": "CBJ",
       "nombre_ganador": "Blue Jackets de Columbus",
-      "probabilidad": 0.5321,
-      "probabilidad_local": 0.5321,
+      "probabilidad": 0.5276,
+      "probabilidad_local": 0.5276,
       "nivel": "baja",
       "linea": "CBJ -115",
       "casa": "Draft Kings",
@@ -939,7 +955,7 @@
       "prob_mercado_local": 0.5108,
       "portero_local": {
         "nombre": "Jet Greaves",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8901,
         "tiros": 446,
         "gsax": -5.74,
@@ -947,7 +963,7 @@
       },
       "portero_visita": {
         "nombre": "Anton Forsberg",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9062,
         "tiros": 320,
         "gsax": 1.04,
@@ -1015,8 +1031,8 @@
       "nombre_visita": "Stars de Dallas",
       "ganador": "DAL",
       "nombre_ganador": "Stars de Dallas",
-      "probabilidad": 0.5337,
-      "probabilidad_local": 0.4663,
+      "probabilidad": 0.5394,
+      "probabilidad_local": 0.4606,
       "nivel": "baja",
       "linea": "DAL -142",
       "casa": "Draft Kings",
@@ -1025,7 +1041,7 @@
       "prob_mercado_local": 0.4365,
       "portero_local": {
         "nombre": "Stuart Skinner",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.891,
         "tiros": 624,
         "gsax": -7.47,
@@ -1033,7 +1049,7 @@
       },
       "portero_visita": {
         "nombre": "Jake Oettinger",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9082,
         "tiros": 588,
         "gsax": 3.04,
@@ -1054,8 +1070,8 @@
       "nombre_visita": "Sharks de San José",
       "ganador": "SJS",
       "nombre_ganador": "Sharks de San José",
-      "probabilidad": 0.6138,
-      "probabilidad_local": 0.3862,
+      "probabilidad": 0.6171,
+      "probabilidad_local": 0.3829,
       "nivel": "media",
       "linea": "SJS -162",
       "casa": "Draft Kings",
@@ -1064,7 +1080,7 @@
       "prob_mercado_local": 0.4066,
       "portero_local": {
         "nombre": "Leevi Merilainen",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8763,
         "tiros": 695,
         "gsax": -18.59,
@@ -1072,7 +1088,7 @@
       },
       "portero_visita": {
         "nombre": "Yaroslav Askarov",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8866,
         "tiros": 732,
         "gsax": -12.0,
