@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T12:24:45.977772-04:00",
+  "actualizado": "2026-12-20T16:12:10.256642-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-20",
   "umbral_alta": 0.68,
@@ -147,7 +147,7 @@
         },
         "portero_visita": {
           "nombre": "Casey DeSmith",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8711,
           "tiros": 194,
           "gsax": -6.18,
@@ -207,9 +207,9 @@
         "nombre_visita": "Predators de Nashville",
         "ganador": "NJD",
         "nombre_ganador": "Devils de New Jersey",
-        "probabilidad": 0.5301,
-        "probabilidad_local": 0.5301,
-        "nivel": "baja",
+        "probabilidad": 0.5605,
+        "probabilidad_local": 0.5605,
+        "nivel": "media",
         "linea": "NJD -162",
         "casa": "DraftKings",
         "cuota_local": -162,
@@ -217,19 +217,19 @@
         "prob_mercado_local": 0.5934,
         "portero_local": {
           "nombre": "Connor Hellebuyck",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9126,
           "tiros": 469,
           "gsax": 4.49,
           "partidos": 19
         },
         "portero_visita": {
-          "nombre": "Juuse Saros",
-          "estado": "expected",
-          "sv": 0.9077,
-          "tiros": 758,
-          "gsax": 3.53,
-          "partidos": 27
+          "nombre": "Justus Annunen",
+          "estado": "confirmed",
+          "sv": 0.8684,
+          "tiros": 228,
+          "gsax": -7.88,
+          "partidos": 10
         },
         "estado": "programado",
         "periodo": "",
@@ -250,9 +250,9 @@
         "nombre_visita": "Rangers de Nueva York",
         "ganador": "NYI",
         "nombre_ganador": "Islanders de Nueva York",
-        "probabilidad": 0.5556,
-        "probabilidad_local": 0.5556,
-        "nivel": "media",
+        "probabilidad": 0.5468,
+        "probabilidad_local": 0.5468,
+        "nivel": "baja",
         "linea": "NYI -120",
         "casa": "DraftKings",
         "cuota_local": -120,
@@ -267,16 +267,20 @@
           "partidos": 25
         },
         "portero_visita": {
-          "nombre": "Joonas Korpisalo",
-          "estado": "expected",
-          "sv": 0.8875,
-          "tiros": 320,
-          "gsax": -4.96,
-          "partidos": 11
+          "nombre": "Dylan Garand",
+          "estado": "confirmed",
+          "sv": 0.9028,
+          "tiros": 535,
+          "gsax": -0.11,
+          "partidos": 22
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5556,
+        "portero_local_anterior": "Ilya Sorokin",
+        "portero_visita_anterior": "Joonas Korpisalo"
       },
       {
         "id": "2026020583",
@@ -299,7 +303,7 @@
         "prob_mercado_local": 0.5635,
         "portero_local": {
           "nombre": "Devon Levi",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9049,
           "tiros": 568,
           "gsax": 1.1,
@@ -701,7 +705,7 @@
       },
       "portero_visita": {
         "nombre": "Casey DeSmith",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8711,
         "tiros": 194,
         "gsax": -6.18,
@@ -761,9 +765,9 @@
       "nombre_visita": "Predators de Nashville",
       "ganador": "NJD",
       "nombre_ganador": "Devils de New Jersey",
-      "probabilidad": 0.5301,
-      "probabilidad_local": 0.5301,
-      "nivel": "baja",
+      "probabilidad": 0.5605,
+      "probabilidad_local": 0.5605,
+      "nivel": "media",
       "linea": "NJD -162",
       "casa": "DraftKings",
       "cuota_local": -162,
@@ -771,19 +775,19 @@
       "prob_mercado_local": 0.5934,
       "portero_local": {
         "nombre": "Connor Hellebuyck",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9126,
         "tiros": 469,
         "gsax": 4.49,
         "partidos": 19
       },
       "portero_visita": {
-        "nombre": "Juuse Saros",
-        "estado": "expected",
-        "sv": 0.9077,
-        "tiros": 758,
-        "gsax": 3.53,
-        "partidos": 27
+        "nombre": "Justus Annunen",
+        "estado": "confirmed",
+        "sv": 0.8684,
+        "tiros": 228,
+        "gsax": -7.88,
+        "partidos": 10
       },
       "estado": "programado",
       "periodo": "",
@@ -804,9 +808,9 @@
       "nombre_visita": "Rangers de Nueva York",
       "ganador": "NYI",
       "nombre_ganador": "Islanders de Nueva York",
-      "probabilidad": 0.5556,
-      "probabilidad_local": 0.5556,
-      "nivel": "media",
+      "probabilidad": 0.5468,
+      "probabilidad_local": 0.5468,
+      "nivel": "baja",
       "linea": "NYI -120",
       "casa": "DraftKings",
       "cuota_local": -120,
@@ -821,16 +825,20 @@
         "partidos": 25
       },
       "portero_visita": {
-        "nombre": "Joonas Korpisalo",
-        "estado": "expected",
-        "sv": 0.8875,
-        "tiros": 320,
-        "gsax": -4.96,
-        "partidos": 11
+        "nombre": "Dylan Garand",
+        "estado": "confirmed",
+        "sv": 0.9028,
+        "tiros": 535,
+        "gsax": -0.11,
+        "partidos": 22
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.5556,
+      "portero_local_anterior": "Ilya Sorokin",
+      "portero_visita_anterior": "Joonas Korpisalo"
     },
     {
       "id": "2026020583",
@@ -853,7 +861,7 @@
       "prob_mercado_local": 0.5635,
       "portero_local": {
         "nombre": "Devon Levi",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9049,
         "tiros": 568,
         "gsax": 1.1,
