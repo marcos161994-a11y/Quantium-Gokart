@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T16:12:10.256642-04:00",
+  "actualizado": "2026-12-20T19:43:50.068888-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-20",
   "umbral_alta": 0.68,
@@ -250,9 +250,9 @@
         "nombre_visita": "Rangers de Nueva York",
         "ganador": "NYI",
         "nombre_ganador": "Islanders de Nueva York",
-        "probabilidad": 0.5468,
-        "probabilidad_local": 0.5468,
-        "nivel": "baja",
+        "probabilidad": 0.5523,
+        "probabilidad_local": 0.5523,
+        "nivel": "media",
         "linea": "NYI -120",
         "casa": "DraftKings",
         "cuota_local": -120,
@@ -260,7 +260,7 @@
         "prob_mercado_local": 0.5217,
         "portero_local": {
           "nombre": "Ilya Sorokin",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9187,
           "tiros": 713,
           "gsax": 11.16,
@@ -455,8 +455,8 @@
         "nombre_visita": "Blue Jackets de Columbus",
         "ganador": "PHI",
         "nombre_ganador": "Flyers de Filadelfia",
-        "probabilidad": 0.553,
-        "probabilidad_local": 0.553,
+        "probabilidad": 0.5515,
+        "probabilidad_local": 0.5515,
         "nivel": "media",
         "linea": "",
         "casa": "",
@@ -464,12 +464,12 @@
         "cuota_visita": null,
         "prob_mercado_local": null,
         "portero_local": {
-          "nombre": "Aleksei Kolosov",
+          "nombre": "Joseph Woll",
           "estado": "expected",
-          "sv": null,
-          "tiros": null,
-          "gsax": null,
-          "partidos": null
+          "sv": 0.8963,
+          "tiros": 617,
+          "gsax": -4.15,
+          "partidos": 22
         },
         "portero_visita": {
           "nombre": "Cam Talbot",
@@ -481,7 +481,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.553,
+        "portero_local_anterior": "Aleksei Kolosov",
+        "portero_visita_anterior": "Cam Talbot"
       },
       {
         "id": "2026020588",
@@ -808,9 +812,9 @@
       "nombre_visita": "Rangers de Nueva York",
       "ganador": "NYI",
       "nombre_ganador": "Islanders de Nueva York",
-      "probabilidad": 0.5468,
-      "probabilidad_local": 0.5468,
-      "nivel": "baja",
+      "probabilidad": 0.5523,
+      "probabilidad_local": 0.5523,
+      "nivel": "media",
       "linea": "NYI -120",
       "casa": "DraftKings",
       "cuota_local": -120,
@@ -818,7 +822,7 @@
       "prob_mercado_local": 0.5217,
       "portero_local": {
         "nombre": "Ilya Sorokin",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9187,
         "tiros": 713,
         "gsax": 11.16,
