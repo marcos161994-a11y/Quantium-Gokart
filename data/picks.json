@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:58:57.962360-04:00",
+  "actualizado": "2026-12-20T05:03:42.889407-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-19",
   "umbral_alta": 0.68,
@@ -497,8 +497,8 @@
         "nombre_visita": "Stars de Dallas",
         "ganador": "DAL",
         "nombre_ganador": "Stars de Dallas",
-        "probabilidad": 0.5108,
-        "probabilidad_local": 0.4892,
+        "probabilidad": 0.5105,
+        "probabilidad_local": 0.4895,
         "nivel": "baja",
         "linea": "",
         "casa": "",
@@ -508,10 +508,10 @@
         "portero_local": {
           "nombre": "Nico Daws",
           "estado": "expected",
-          "sv": 0.9058,
-          "tiros": 382,
-          "gsax": 1.05,
-          "partidos": 15
+          "sv": 0.9061,
+          "tiros": 394,
+          "gsax": 1.22,
+          "partidos": 16
         },
         "portero_visita": {
           "nombre": "Casey DeSmith",
