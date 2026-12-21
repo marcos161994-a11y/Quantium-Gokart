@@ -1,40 +1,40 @@
 {
-  "n": 6168,
-  "log_loss_modelo": 0.670734,
-  "brier_modelo": 0.239068,
-  "acierto_modelo": 0.581226,
+  "n": 6176,
+  "log_loss_modelo": 0.670623,
+  "brier_modelo": 0.239015,
+  "acierto_modelo": 0.581444,
   "umbral_alta": 0.7,
   "temporada_examen": 20252026,
   "g0": null,
   "encogimiento_justificado": false,
   "delta_log_loss_encogido": 0.004173,
   "mercado": {
-    "n": 6166,
-    "log_loss_modelo": 0.670795,
-    "log_loss_mercado": 0.661932,
-    "brier_modelo": 0.239097,
-    "brier_mercado": 0.234896,
-    "n_draftkings": 4324,
-    "log_loss_modelo_dk": 0.670029,
-    "log_loss_mercado_dk": 0.661344,
-    "brier_modelo_dk": 0.238668,
-    "brier_mercado_dk": 0.234617
+    "n": 6174,
+    "log_loss_modelo": 0.670684,
+    "log_loss_mercado": 0.661885,
+    "brier_modelo": 0.239044,
+    "brier_mercado": 0.234873,
+    "n_draftkings": 4332,
+    "log_loss_modelo_dk": 0.669872,
+    "log_loss_mercado_dk": 0.661278,
+    "brier_modelo_dk": 0.238593,
+    "brier_mercado_dk": 0.234585
   },
   "por_nivel_oos": {
     "alta": {
-      "aciertos": 649,
-      "total": 918,
-      "pct": 0.707
+      "aciertos": 650,
+      "total": 919,
+      "pct": 0.7073
     },
     "media": {
-      "aciertos": 2049,
-      "total": 3497,
-      "pct": 0.5859
+      "aciertos": 2051,
+      "total": 3499,
+      "pct": 0.5862
     },
     "baja": {
-      "aciertos": 887,
-      "total": 1753,
-      "pct": 0.506
+      "aciertos": 890,
+      "total": 1758,
+      "pct": 0.5063
     }
   },
   "por_nivel_examen": {
@@ -107,14 +107,14 @@
     {
       "temporada": 20262027,
       "n_entrenamiento": 6993,
-      "n_examen": 576,
+      "n_examen": 584,
       "g0": 40,
-      "log_loss_sin_encoger": 0.663193,
-      "log_loss_encogido": 0.676026,
-      "brier_sin_encoger": 0.235431,
-      "brier_encogido": 0.241553,
-      "log_loss": 0.663193,
-      "brier": 0.235431
+      "log_loss_sin_encoger": 0.662122,
+      "log_loss_encogido": 0.674969,
+      "brier_sin_encoger": 0.234919,
+      "brier_encogido": 0.241041,
+      "log_loss": 0.662122,
+      "brier": 0.234919
     }
   ]
 }
