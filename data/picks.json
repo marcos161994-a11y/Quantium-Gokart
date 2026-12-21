@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T16:12:17.979253-04:00",
+  "actualizado": "2026-12-21T16:29:41.432132-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-21",
   "umbral_alta": 0.68,
@@ -386,8 +386,8 @@
         "nombre_visita": "Canadiens de Montreal",
         "ganador": "MTL",
         "nombre_ganador": "Canadiens de Montreal",
-        "probabilidad": 0.5782,
-        "probabilidad_local": 0.4218,
+        "probabilidad": 0.5784,
+        "probabilidad_local": 0.4216,
         "nivel": "media",
         "linea": "MTL -162",
         "casa": "Draft Kings",
@@ -405,9 +405,9 @@
         "portero_visita": {
           "nombre": "Jacob Fowler",
           "estado": "expected",
-          "sv": 0.9087,
-          "tiros": 624,
-          "gsax": 3.53,
+          "sv": 0.9089,
+          "tiros": 626,
+          "gsax": 3.72,
           "partidos": 22
         },
         "estado": "programado",
