@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T16:29:41.432132-04:00",
+  "actualizado": "2026-12-21T22:18:14.279459-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-21",
   "umbral_alta": 0.68,
@@ -181,8 +181,8 @@
         "nombre_visita": "Hurricanes de Carolina",
         "ganador": "CAR",
         "nombre_ganador": "Hurricanes de Carolina",
-        "probabilidad": 0.6235,
-        "probabilidad_local": 0.3765,
+        "probabilidad": 0.6264,
+        "probabilidad_local": 0.3736,
         "nivel": "media",
         "linea": "CAR -162",
         "casa": "Draft Kings",
@@ -199,7 +199,7 @@
         },
         "portero_visita": {
           "nombre": "Brandon Bussi",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9093,
           "tiros": 364,
           "gsax": 2.31,
@@ -269,8 +269,8 @@
         "nombre_visita": "Bruins de Boston",
         "ganador": "NYI",
         "nombre_ganador": "Islanders de Nueva York",
-        "probabilidad": 0.5355,
-        "probabilidad_local": 0.5355,
+        "probabilidad": 0.5181,
+        "probabilidad_local": 0.5181,
         "nivel": "baja",
         "linea": "NYI -110",
         "casa": "Draft Kings",
@@ -278,12 +278,12 @@
         "cuota_visita": -110,
         "prob_mercado_local": 0.5,
         "portero_local": {
-          "nombre": "Ilya Sorokin",
+          "nombre": "Semyon Varlamov",
           "estado": "expected",
-          "sv": 0.9184,
-          "tiros": 735,
-          "gsax": 11.29,
-          "partidos": 26
+          "sv": 0.8951,
+          "tiros": 324,
+          "gsax": -2.57,
+          "partidos": 13
         },
         "portero_visita": {
           "nombre": "Jeremy Swayman",
@@ -295,7 +295,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5355,
+        "portero_local_anterior": "Ilya Sorokin",
+        "portero_visita_anterior": "Jeremy Swayman"
       },
       {
         "id": "2026020592",
@@ -834,8 +838,8 @@
       "nombre_visita": "Hurricanes de Carolina",
       "ganador": "CAR",
       "nombre_ganador": "Hurricanes de Carolina",
-      "probabilidad": 0.6235,
-      "probabilidad_local": 0.3765,
+      "probabilidad": 0.6264,
+      "probabilidad_local": 0.3736,
       "nivel": "media",
       "linea": "CAR -162",
       "casa": "Draft Kings",
@@ -852,7 +856,7 @@
       },
       "portero_visita": {
         "nombre": "Brandon Bussi",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9093,
         "tiros": 364,
         "gsax": 2.31,
