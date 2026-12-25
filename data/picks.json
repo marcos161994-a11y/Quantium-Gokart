@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T07:22:43.603806-04:00",
+  "actualizado": "2026-12-25T13:40:59.924355-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-25",
   "umbral_alta": 0.68,
@@ -215,11 +215,11 @@
         "probabilidad": 0.5727,
         "probabilidad_local": 0.5727,
         "nivel": "media",
-        "linea": "NSH -162",
+        "linea": "NSH -148",
         "casa": "DraftKings",
-        "cuota_local": -162,
-        "cuota_visita": 136,
-        "prob_mercado_local": 0.5934,
+        "cuota_local": -148,
+        "cuota_visita": 124,
+        "prob_mercado_local": 0.5721,
         "portero_local": {
           "nombre": "Juuse Saros",
           "estado": "expected",

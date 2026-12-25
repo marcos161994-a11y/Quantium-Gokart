@@ -659,6 +659,17 @@
       "umbral_alta": 0.7,
       "log_loss_backtest": 0.670945,
       "n_backtest": 6192
+    },
+    {
+      "fecha": "2026-12-25T17:40:59Z",
+      "promovido": false,
+      "log_loss_nuevo": 0.665904,
+      "log_loss_anterior": 0.665348,
+      "n_examen": 400,
+      "g0": null,
+      "umbral_alta": 0.7,
+      "log_loss_backtest": 0.670945,
+      "n_backtest": 6192
     }
   ]
 }
