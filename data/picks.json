@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T12:50:24.696047-04:00",
+  "actualizado": "2026-12-26T13:00:49.381246-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-26",
   "umbral_alta": 0.68,
@@ -273,7 +273,7 @@
         "prob_mercado_local": 0.6575,
         "portero_local": {
           "nombre": "Jesper Wallstedt",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.9042,
           "tiros": 793,
           "gsax": 0.92,
@@ -351,7 +351,7 @@
         "prob_mercado_local": 0.6164,
         "portero_local": {
           "nombre": "Dustin Wolf",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8804,
           "tiros": 644,
           "gsax": -14.53,
@@ -996,7 +996,7 @@
       "prob_mercado_local": 0.6575,
       "portero_local": {
         "nombre": "Jesper Wallstedt",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.9042,
         "tiros": 793,
         "gsax": 0.92,
@@ -1074,7 +1074,7 @@
       "prob_mercado_local": 0.6164,
       "portero_local": {
         "nombre": "Dustin Wolf",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8804,
         "tiros": 644,
         "gsax": -14.53,
