@@ -1,39 +1,39 @@
 {
-  "n": 6192,
-  "log_loss_modelo": 0.670945,
-  "brier_modelo": 0.23917,
-  "acierto_modelo": 0.580911,
+  "n": 6203,
+  "log_loss_modelo": 0.670879,
+  "brier_modelo": 0.239139,
+  "acierto_modelo": 0.581009,
   "umbral_alta": 0.7,
   "temporada_examen": 20252026,
   "g0": null,
   "encogimiento_justificado": false,
   "delta_log_loss_encogido": 0.004173,
   "mercado": {
-    "n": 6190,
-    "log_loss_modelo": 0.671007,
-    "log_loss_mercado": 0.662276,
-    "brier_modelo": 0.239199,
-    "brier_mercado": 0.235061,
-    "n_draftkings": 4348,
-    "log_loss_modelo_dk": 0.670335,
-    "log_loss_mercado_dk": 0.661837,
-    "brier_modelo_dk": 0.238816,
-    "brier_mercado_dk": 0.234854
+    "n": 6201,
+    "log_loss_modelo": 0.670941,
+    "log_loss_mercado": 0.662267,
+    "brier_modelo": 0.239168,
+    "brier_mercado": 0.235058,
+    "n_draftkings": 4359,
+    "log_loss_modelo_dk": 0.670242,
+    "log_loss_mercado_dk": 0.661826,
+    "brier_modelo_dk": 0.238773,
+    "brier_mercado_dk": 0.23485
   },
   "por_nivel_oos": {
     "alta": {
-      "aciertos": 650,
-      "total": 920,
-      "pct": 0.7065
+      "aciertos": 651,
+      "total": 921,
+      "pct": 0.7068
     },
     "media": {
-      "aciertos": 2054,
-      "total": 3510,
-      "pct": 0.5852
+      "aciertos": 2058,
+      "total": 3516,
+      "pct": 0.5853
     },
     "baja": {
-      "aciertos": 893,
-      "total": 1762,
+      "aciertos": 895,
+      "total": 1766,
       "pct": 0.5068
     }
   },
@@ -107,14 +107,14 @@
     {
       "temporada": 20262027,
       "n_entrenamiento": 6993,
-      "n_examen": 600,
+      "n_examen": 611,
       "g0": 40,
-      "log_loss_sin_encoger": 0.665681,
-      "log_loss_encogido": 0.67784,
-      "brier_sin_encoger": 0.236631,
-      "brier_encogido": 0.242433,
-      "log_loss": 0.665681,
-      "brier": 0.236631
+      "log_loss_sin_encoger": 0.665105,
+      "log_loss_encogido": 0.677148,
+      "brier_sin_encoger": 0.236361,
+      "brier_encogido": 0.242103,
+      "log_loss": 0.665105,
+      "brier": 0.236361
     }
   ]
 }
