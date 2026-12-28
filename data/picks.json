@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T17:28:09.603405-04:00",
+  "actualizado": "2026-12-28T17:44:29.762058-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-28",
   "umbral_alta": 0.68,
@@ -698,8 +698,8 @@
         "nombre_visita": "Maple Leafs de Toronto",
         "ganador": "ANA",
         "nombre_ganador": "Ducks de Anaheim",
-        "probabilidad": 0.5718,
-        "probabilidad_local": 0.5718,
+        "probabilidad": 0.5509,
+        "probabilidad_local": 0.5509,
         "nivel": "media",
         "linea": "ANA -125",
         "casa": "Draft Kings",
@@ -707,12 +707,12 @@
         "cuota_visita": 105,
         "prob_mercado_local": 0.5325,
         "portero_local": {
-          "nombre": "Ville Husso",
+          "nombre": "Lukas Dostal",
           "estado": "expected",
-          "sv": 0.8784,
-          "tiros": 370,
-          "gsax": -9.11,
-          "partidos": 17
+          "sv": 0.8499,
+          "tiros": 453,
+          "gsax": -24.06,
+          "partidos": 20
         },
         "portero_visita": {
           "nombre": "Anthony Stolarz",
@@ -724,7 +724,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5718,
+        "portero_local_anterior": "Ville Husso",
+        "portero_visita_anterior": "Anthony Stolarz"
       }
     ]
   },
