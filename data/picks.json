@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T17:44:29.762058-04:00",
+  "actualizado": "2026-12-29T00:03:06.919391-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-28",
   "umbral_alta": 0.68,
@@ -386,8 +386,8 @@
         "nombre_visita": "Predators de Nashville",
         "ganador": "TBL",
         "nombre_ganador": "Lightning de Tampa Bay",
-        "probabilidad": 0.5446,
-        "probabilidad_local": 0.5446,
+        "probabilidad": 0.5242,
+        "probabilidad_local": 0.5242,
         "nivel": "baja",
         "linea": "TBL -180",
         "casa": "Draft Kings",
@@ -397,22 +397,26 @@
         "portero_local": {
           "nombre": "Dennis Hildeby",
           "estado": "expected",
-          "sv": 0.8828,
-          "tiros": 273,
-          "gsax": -5.52,
-          "partidos": 11
+          "sv": 0.887,
+          "tiros": 292,
+          "gsax": -4.68,
+          "partidos": 12
         },
         "portero_visita": {
-          "nombre": "Justus Annunen",
+          "nombre": "Juuse Saros",
           "estado": "expected",
-          "sv": 0.8715,
-          "tiros": 249,
-          "gsax": -7.85,
-          "partidos": 11
+          "sv": 0.9104,
+          "tiros": 815,
+          "gsax": 6.05,
+          "partidos": 29
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5446,
+        "portero_local_anterior": "Dennis Hildeby",
+        "portero_visita_anterior": "Justus Annunen"
       },
       {
         "id": "2026020629",
