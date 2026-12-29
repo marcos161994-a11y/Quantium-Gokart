@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T14:46:26.377004-04:00",
+  "actualizado": "2026-12-29T15:17:23.810741-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-29",
   "umbral_alta": 0.68,
@@ -402,7 +402,7 @@
         },
         "portero_visita": {
           "nombre": "Dan Vladar",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8798,
           "tiros": 391,
           "gsax": -9.07,
@@ -433,7 +433,7 @@
         "prob_mercado_local": 0.5043,
         "portero_local": {
           "nombre": "Lukas Dostal",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8499,
           "tiros": 453,
           "gsax": -24.06,
@@ -1055,7 +1055,7 @@
       },
       "portero_visita": {
         "nombre": "Dan Vladar",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8798,
         "tiros": 391,
         "gsax": -9.07,
@@ -1086,7 +1086,7 @@
       "prob_mercado_local": 0.5043,
       "portero_local": {
         "nombre": "Lukas Dostal",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8499,
         "tiros": 453,
         "gsax": -24.06,
