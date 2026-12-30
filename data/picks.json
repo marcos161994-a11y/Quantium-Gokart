@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T14:24:57.044956-04:00",
+  "actualizado": "2026-12-30T14:47:11.176873-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-30",
   "umbral_alta": 0.68,
@@ -148,7 +148,7 @@
         "prob_mercado_local": 0.4957,
         "portero_local": {
           "nombre": "Leevi Merilainen",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8824,
           "tiros": 774,
           "gsax": -15.92,
@@ -664,7 +664,7 @@
       "prob_mercado_local": 0.4957,
       "portero_local": {
         "nombre": "Leevi Merilainen",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8824,
         "tiros": 774,
         "gsax": -15.92,
