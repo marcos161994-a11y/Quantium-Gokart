@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T20:12:17.911264-04:00",
+  "actualizado": "2026-12-31T00:30:53.461905-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2026-12-30",
   "umbral_alta": 0.68,
@@ -413,8 +413,8 @@
         "nombre_visita": "Avalanche de Colorado",
         "ganador": "COL",
         "nombre_ganador": "Avalanche de Colorado",
-        "probabilidad": 0.5523,
-        "probabilidad_local": 0.4477,
+        "probabilidad": 0.5541,
+        "probabilidad_local": 0.4459,
         "nivel": "media",
         "linea": "COL -135",
         "casa": "DraftKings",
@@ -431,7 +431,7 @@
         },
         "portero_visita": {
           "nombre": "Scott Wedgewood",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8871,
           "tiros": 372,
           "gsax": -5.92,
