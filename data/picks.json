@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:50:11.175816-04:00",
+  "actualizado": "2027-01-01T15:08:55.158596-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2027-01-01",
   "umbral_alta": 0.68,
@@ -152,7 +152,7 @@
         "prob_mercado_local": 0.5174,
         "portero_local": {
           "nombre": "Alex Nedeljkovic",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8925,
           "tiros": 521,
           "gsax": -5.46,
@@ -538,8 +538,8 @@
         "nombre_visita": "Maple Leafs de Toronto",
         "ganador": "SJS",
         "nombre_ganador": "Sharks de San José",
-        "probabilidad": 0.5199,
-        "probabilidad_local": 0.5199,
+        "probabilidad": 0.5321,
+        "probabilidad_local": 0.5321,
         "nivel": "baja",
         "linea": "TOR -130",
         "casa": "DraftKings",
@@ -549,10 +549,9 @@
         "portero_local": {
           "nombre": "Eric Comrie",
           "estado": "expected",
-          "sv": 0.8,
-          "tiros": 25,
-          "gsax": -2.57,
-          "partidos": 1
+          "sv": null,
+          "tiros": null,
+          "gsax": null
         },
         "portero_visita": {
           "nombre": "Anthony Stolarz",
@@ -910,7 +909,7 @@
       "prob_mercado_local": 0.5174,
       "portero_local": {
         "nombre": "Alex Nedeljkovic",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8925,
         "tiros": 521,
         "gsax": -5.46,
