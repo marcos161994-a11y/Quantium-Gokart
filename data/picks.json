@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T13:22:53.873531-04:00",
+  "actualizado": "2027-01-02T13:36:51.963790-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2027-01-02",
   "umbral_alta": 0.68,
@@ -261,10 +261,10 @@
         "equipo_visita": "STL",
         "nombre_local": "Wild de Minnesota",
         "nombre_visita": "Blues de San Luis",
-        "ganador": "MIN",
-        "nombre_ganador": "Wild de Minnesota",
-        "probabilidad": 0.5296,
-        "probabilidad_local": 0.5296,
+        "ganador": "STL",
+        "nombre_ganador": "Blues de San Luis",
+        "probabilidad": 0.5271,
+        "probabilidad_local": 0.4729,
         "nivel": "baja",
         "linea": "MIN -155",
         "casa": "Draft Kings",
@@ -280,16 +280,20 @@
           "partidos": 7
         },
         "portero_visita": {
-          "nombre": "Jordan Binnington",
-          "estado": "expected",
-          "sv": 0.8537,
-          "tiros": 376,
-          "gsax": -18.53,
-          "partidos": 13
+          "nombre": "Joel Hofer",
+          "estado": "confirmed",
+          "sv": 0.9164,
+          "tiros": 873,
+          "gsax": 11.68,
+          "partidos": 30
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5296,
+        "portero_local_anterior": "Filip Gustavsson",
+        "portero_visita_anterior": "Jordan Binnington"
       },
       {
         "id": "2026020662",
@@ -398,7 +402,7 @@
         "prob_mercado_local": 0.6958,
         "portero_local": {
           "nombre": "Casey DeSmith",
-          "estado": "expected",
+          "estado": "confirmed",
           "sv": 0.8642,
           "tiros": 243,
           "gsax": -9.43,
@@ -1031,10 +1035,10 @@
       "equipo_visita": "STL",
       "nombre_local": "Wild de Minnesota",
       "nombre_visita": "Blues de San Luis",
-      "ganador": "MIN",
-      "nombre_ganador": "Wild de Minnesota",
-      "probabilidad": 0.5296,
-      "probabilidad_local": 0.5296,
+      "ganador": "STL",
+      "nombre_ganador": "Blues de San Luis",
+      "probabilidad": 0.5271,
+      "probabilidad_local": 0.4729,
       "nivel": "baja",
       "linea": "MIN -155",
       "casa": "Draft Kings",
@@ -1050,16 +1054,20 @@
         "partidos": 7
       },
       "portero_visita": {
-        "nombre": "Jordan Binnington",
-        "estado": "expected",
-        "sv": 0.8537,
-        "tiros": 376,
-        "gsax": -18.53,
-        "partidos": 13
+        "nombre": "Joel Hofer",
+        "estado": "confirmed",
+        "sv": 0.9164,
+        "tiros": 873,
+        "gsax": 11.68,
+        "partidos": 30
       },
       "estado": "programado",
       "periodo": "",
-      "acierto": null
+      "acierto": null,
+      "portero_cambiado": true,
+      "probabilidad_anterior": 0.5296,
+      "portero_local_anterior": "Filip Gustavsson",
+      "portero_visita_anterior": "Jordan Binnington"
     },
     {
       "id": "2026020662",
@@ -1168,7 +1176,7 @@
       "prob_mercado_local": 0.6958,
       "portero_local": {
         "nombre": "Casey DeSmith",
-        "estado": "expected",
+        "estado": "confirmed",
         "sv": 0.8642,
         "tiros": 243,
         "gsax": -9.43,
