@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T15:08:55.158596-04:00",
+  "actualizado": "2027-01-01T20:50:18.811939-04:00",
   "zona": "America/Puerto_Rico",
   "fecha": "2027-01-01",
   "umbral_alta": 0.68,
@@ -382,8 +382,8 @@
         "nombre_visita": "Predators de Nashville",
         "ganador": "CAR",
         "nombre_ganador": "Hurricanes de Carolina",
-        "probabilidad": 0.7058,
-        "probabilidad_local": 0.7058,
+        "probabilidad": 0.691,
+        "probabilidad_local": 0.691,
         "nivel": "alta",
         "linea": "CAR -305",
         "casa": "DraftKings",
@@ -399,16 +399,20 @@
           "partidos": 24
         },
         "portero_visita": {
-          "nombre": "Justus Annunen",
+          "nombre": "Juuse Saros",
           "estado": "expected",
-          "sv": 0.8805,
-          "tiros": 293,
-          "gsax": -6.58,
-          "partidos": 12
+          "sv": 0.9088,
+          "tiros": 844,
+          "gsax": 4.87,
+          "partidos": 30
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.7058,
+        "portero_local_anterior": "Pyotr Kochetkov",
+        "portero_visita_anterior": "Justus Annunen"
       },
       {
         "id": "2026020660",
@@ -538,8 +542,8 @@
         "nombre_visita": "Maple Leafs de Toronto",
         "ganador": "SJS",
         "nombre_ganador": "Sharks de San José",
-        "probabilidad": 0.5321,
-        "probabilidad_local": 0.5321,
+        "probabilidad": 0.5149,
+        "probabilidad_local": 0.5149,
         "nivel": "baja",
         "linea": "TOR -130",
         "casa": "DraftKings",
@@ -547,11 +551,12 @@
         "cuota_visita": -130,
         "prob_mercado_local": 0.4573,
         "portero_local": {
-          "nombre": "Eric Comrie",
+          "nombre": "Yaroslav Askarov",
           "estado": "expected",
-          "sv": null,
-          "tiros": null,
-          "gsax": null
+          "sv": 0.8868,
+          "tiros": 733,
+          "gsax": -11.9,
+          "partidos": 27
         },
         "portero_visita": {
           "nombre": "Anthony Stolarz",
@@ -563,7 +568,11 @@
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.5321,
+        "portero_local_anterior": "Eric Comrie",
+        "portero_visita_anterior": "Anthony Stolarz"
       },
       {
         "id": "2026020664",
@@ -576,9 +585,9 @@
         "nombre_visita": "Blackhawks de Chicago",
         "ganador": "DAL",
         "nombre_ganador": "Stars de Dallas",
-        "probabilidad": 0.6763,
-        "probabilidad_local": 0.6763,
-        "nivel": "media",
+        "probabilidad": 0.6923,
+        "probabilidad_local": 0.6923,
+        "nivel": "alta",
         "linea": "DAL -310",
         "casa": "DraftKings",
         "cuota_local": -310,
@@ -593,16 +602,20 @@
           "partidos": 30
         },
         "portero_visita": {
-          "nombre": "Drew Commesso",
+          "nombre": "Spencer Knight",
           "estado": "expected",
-          "sv": 0.9077,
-          "tiros": 195,
-          "gsax": 0.91,
-          "partidos": 8
+          "sv": 0.8835,
+          "tiros": 781,
+          "gsax": -15.24,
+          "partidos": 28
         },
         "estado": "programado",
         "periodo": "",
-        "acierto": null
+        "acierto": null,
+        "portero_cambiado": true,
+        "probabilidad_anterior": 0.6763,
+        "portero_local_anterior": "Jake Oettinger",
+        "portero_visita_anterior": "Drew Commesso"
       },
       {
         "id": "2026020665",
